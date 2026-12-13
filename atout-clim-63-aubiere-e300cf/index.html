@@ -110,27 +110,23 @@ p{margin:0}ul{margin:0;padding:0;list-style:none}
 @media (prefers-reduced-motion:no-preference){.tb-p.on .tb-ph img{animation:fz .8s var(--ease)}.tb-p.on .tb-tx>*{animation:up .6s var(--ease) both;animation-delay:calc(var(--i,0)*.06s)}}
 @keyframes fz{from{opacity:0;transform:scale(1.04)}}
 
-/* SITUATIONS (bloc marine) */
-.dk{position:relative;overflow:hidden;isolation:isolate;background:var(--ink);color:#fff;border-radius:36px;padding:72px 64px 56px}
-.dk::before{content:"";position:absolute;z-index:-1;width:620px;height:620px;right:-200px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(12,180,228,.38),transparent 66%)}
-.dk::after{content:"";position:absolute;z-index:-1;width:520px;height:520px;left:-180px;bottom:-280px;border-radius:50%;background:radial-gradient(circle,rgba(252,204,48,.22),transparent 66%)}
-.dk .lead{color:rgba(255,255,255,.72)}
-.dk .si-l{border-top-color:rgba(255,255,255,.14)}
-.dk .si{border-bottom-color:rgba(255,255,255,.14)}
-.dk .si-r b{color:var(--sky)}
-.dk .si-r span{color:rgba(255,255,255,.7)}
-.dk .si-r a{color:#fff}
-.si-l{margin-top:40px;border-top:1px solid var(--line)}
-.si{display:grid;grid-template-columns:64px 1fr 1fr;gap:28px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.si img{width:64px;height:64px;border-radius:14px;object-fit:cover}
-.si-q{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:650;letter-spacing:-.02em;line-height:1.3}
-.si-r{display:grid;gap:2px}
-.si-r b{font-weight:750;color:var(--blue)}
-.si-r span{color:var(--mut);font-size:15px}
-.si-r a{justify-self:start;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:2px;font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid var(--sun);line-height:1.2;padding-top:10px}
-.si-r a .ic{width:1em;height:1em;transition:transform .3s var(--ease)}
-.si-r a:hover .ic:last-child{transform:translate(2px,-2px)}
-@media (hover:hover){.si{transition:background .4s,padding .4s var(--ease)}.si img{transition:transform .5s var(--ease)}.si:hover{background:linear-gradient(90deg,rgba(12,180,228,.14),rgba(252,204,48,.08) 70%,transparent);padding-left:14px}.si:hover img{transform:scale(1.06) rotate(-2deg)}}
+/* INTERVENTIONS (carrousel) */
+.it-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.it-n{display:flex;gap:10px}
+.it-b{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;box-shadow:var(--sh);transition:background .3s,color .3s,scale .3s var(--ease),opacity .3s}
+.it-b .ic{width:20px;height:20px}.it-b--p .ic{rotate:90deg}.it-b--n .ic{rotate:-90deg}
+.it-b:hover{background:var(--ink);color:#fff;scale:1.06}.it-b[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.it-l{display:flex;gap:16px;margin:34px -22px 0;padding:6px 22px 30px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;scrollbar-width:none;list-style:none}
+.it-l::-webkit-scrollbar{display:none}
+.it-c{position:relative;flex:0 0 calc((100% - 48px)/3.3);aspect-ratio:362/560;border-radius:var(--rb);overflow:hidden;scroll-snap-align:start;color:#fff;background:var(--ink);box-shadow:0 30px 40px -28px rgba(10,38,56,.6)}
+.it-c img{width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
+.it-c::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,38,56,.55) 68%,rgba(10,38,56,.94))}
+.it-x{position:absolute;z-index:1;left:24px;right:22px;bottom:26px;transition:translate .5s var(--ease)}
+.it-m{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:650;color:var(--sun)}
+.it-x h3{margin-top:10px;font-size:1.4rem;line-height:1.15;letter-spacing:-.03em}
+.it-x>p:last-child{margin-top:8px;font-size:15px;line-height:1.45;color:rgba(255,255,255,.85)}
+.it-c:hover img{scale:1.06}.it-c:hover .it-x{translate:0 -6px}
+.it-f{margin-top:-8px;font-size:13px;color:var(--mut)}
 
 /* QUI ON EST */
 .ab{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -179,7 +175,7 @@ p{margin:0}ul{margin:0;padding:0;list-style:none}
 @media (prefers-reduced-motion:no-preference){.zn-m.in .zn-halo{animation:halo 1.4s var(--ease) .3s both}.zn-m.in .zn-p li{animation:pop .5s var(--ease) both;animation-delay:calc(.5s + var(--d,0)*60ms)}.zn-m.in .zn-hq{animation:drop .7s var(--ease) .2s both}}
 @keyframes halo{from{scale:.3;opacity:0}}
 @keyframes pop{from{scale:0}}
-@keyframes drop{from{opacity:0;translate:calc(-100% - 40px) -50%}}
+@keyframes drop{from{opacity:0}}
 
 /* AVIS (exemples) */
 .av-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
@@ -195,15 +191,28 @@ p{margin:0}ul{margin:0;padding:0;list-style:none}
 .av-t p{display:grid;line-height:1.25}.av-t b{font-weight:700}.av-t span{font-size:14px;color:var(--mut)}
 .av-t img.g{margin-left:auto;width:22px;height:22px}
 
-/* FAQ */
-.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.fq-l{display:grid;gap:10px}
-.fq-l details{background:#fff;border-radius:16px;box-shadow:0 0 0 1px rgba(10,38,56,.07)}
-.fq-l summary{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:62px;padding:14px 22px;cursor:pointer;list-style:none;font-weight:700}
-.fq-l summary::-webkit-details-marker{display:none}
-.fq-l summary .ic{color:var(--blue);transition:transform .4s var(--ease)}
-.fq-l details[open] summary .ic{transform:rotate(45deg)}
-.fq-l details p{padding:0 22px 20px;color:var(--mut)}
+/* QUESTIONS EN BULLES */
+.bq{position:relative}
+.bq-col{position:relative;max-width:760px;margin:0 auto;padding:0 22px}
+.bq-col::before{content:"";position:absolute;inset:0 22px;pointer-events:none;border-left:1px solid var(--line);border-right:1px solid var(--line);background:linear-gradient(90deg,transparent calc(33.33% - .5px),var(--line) calc(33.33% - .5px) calc(33.33% + .5px),transparent calc(33.33% + .5px) calc(66.66% - .5px),var(--line) calc(66.66% - .5px) calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+.bq-band{position:relative;text-align:center;padding:26px 20px;background-color:rgba(255,255,255,.7);background-image:radial-gradient(rgba(10,38,56,.14) .8px,transparent 1.1px);background-size:6px 6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bq-band h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1}
+.bq-band--b{padding:30px 20px 34px}
+.bq-band--b p{margin:12px auto 0;max-width:46ch;color:var(--mut)}
+.bq-band--b .btn{margin-top:22px}
+.bq-st{position:relative;width:780px;height:520px;margin:0 auto;left:50%;translate:-50% 0;list-style:none;padding:0;-webkit-mask:linear-gradient(180deg,#000 72%,rgba(0,0,0,.3) 90%,transparent);mask:linear-gradient(180deg,#000 72%,rgba(0,0,0,.3) 90%,transparent)}
+.bq-m{position:absolute;display:flex;align-items:center;gap:10px;rotate:var(--r,0deg);transform-origin:26px 75%}
+.bq-m p{width:255px;margin:0;padding:13px 16px 14px;border-radius:20px 20px 20px 6px;background:linear-gradient(180deg,#0b8cc6,#0a76a8);color:#fff;font-weight:600;font-size:15.5px;line-height:1.28;box-shadow:0 14px 28px -16px rgba(8,107,158,.7)}
+.bq-p p{background:linear-gradient(180deg,#4fb4e0,#b9e3f5 95%)}
+.bq-a{flex:none;display:grid;place-items:center;width:42px;height:42px;margin-top:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 3px 10px rgba(10,38,56,.18);font-weight:750;font-size:14px;background:var(--sky2);color:var(--blue)}
+.bq-m:nth-child(3n+2) .bq-a{background:var(--sun2);color:var(--warm)}.bq-m:nth-child(3n) .bq-a{background:#e4f1ea;color:#24563d}
+@media (prefers-reduced-motion:no-preference){
+ .bq-m.rv{opacity:0;transform:translateY(16px);scale:.86;transition:opacity .7s var(--ease),transform .7s var(--ease),scale .7s var(--ease),rotate .45s var(--ease);transition-delay:calc(var(--i,0)*120ms),calc(var(--i,0)*120ms),calc(var(--i,0)*120ms),0s}
+ .bq-m.rv.in{opacity:1;transform:none;scale:1}
+ .bq-m.in:hover{rotate:0deg;scale:1.05;z-index:2}
+ .bq-m p{animation:bqf 7s ease-in-out infinite;animation-delay:calc(var(--i,0)*-1.3s)}
+}
+@keyframes bqf{50%{translate:0 -7px}}
 
 /* CONTACT */
 .ct{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
@@ -274,10 +283,13 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  .tb-ph{min-height:220px;aspect-ratio:16/10}
  .tb-tx{padding:26px 22px 26px}
  .tb-tx .btn{width:100%}
- .dk{padding:40px 20px 26px;border-radius:26px}
  .zn-c{padding:28px 22px}
+ .ft li a,.ft li span{min-height:44px}.ct-b li{align-items:center;padding:6px 0}.ct-b li a,.ct-b li>span{display:inline-flex;align-items:center;min-height:44px}.ct-b li img,.ct-b li .ic{margin-top:0}
+ .ct-n a{padding:0 16px}.ct-n b{white-space:nowrap;font-size:1.2rem}.ct-n span{font-size:13px;text-align:right}
+ .zn-hq{translate:-50% 16px}.zn-hq::after{right:auto;left:50%;top:-6px;translate:-50% 0;border-radius:3px 0 0 0}
+
+ .it-n{display:none}.it-l{margin:26px -16px 0;padding:6px 16px 26px;scroll-padding:0 16px}.it-c{flex-basis:76%}.it-x{left:20px;bottom:22px}
  .zn-hq{font-size:12.5px;padding:6px 10px 6px 8px}.zn-hq small{font-size:11px}.zn-hq .ic{width:18px;height:18px}.zn-p span{font-size:11.5px}.zn-p .big span{font-size:12.5px}
- .si{grid-template-columns:56px 1fr;gap:6px 16px;align-items:start}.si img{width:56px;height:56px;grid-row:span 2}
  .ab-f{grid-template-columns:1fr}.ab-ph img:last-child{margin-bottom:0}
  .mt{grid-template-columns:1fr;gap:6px;margin-top:32px;padding-left:34px}
  .mt li{padding:0 0 28px}
@@ -285,7 +297,9 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  .mt li:last-child::before{display:none}
  .mt li::after{left:-34px;top:0}
  .av-l{grid-auto-columns:84%}
- .fq{grid-template-columns:1fr;gap:24px}
+ .bq-col{padding:0 16px}.bq-col::before{display:none}
+ .bq-st{width:auto;height:auto;left:0;translate:none;display:grid;gap:20px;padding:30px 0 26px;max-width:440px}
+ .bq-m{position:static!important;--r:0deg}.bq-m p{flex:1;width:auto;font-size:15px}.bq-m:nth-child(even){flex-direction:row-reverse;margin-left:22px}.bq-m:nth-child(odd){margin-right:22px}.bq-m:nth-child(even) p{border-radius:20px 20px 6px 20px}.bq-m:nth-child(4n+1){rotate:-2.5deg}.bq-m:nth-child(4n+2){rotate:2deg}.bq-m:nth-child(4n+3){rotate:-1.5deg}.bq-m:nth-child(4n){rotate:2.5deg}.bq-m{transform-origin:50% 50%}.bq-a{margin-top:0}
  .ct-a,.ct-b{padding:32px 22px}
  .ct-b .btn{width:100%}
  .ft{padding:44px 0 24px}.ft-g{grid-template-columns:1fr 1fr;gap:30px 20px}.ft-g>div:first-child{grid-column:span 2}
@@ -305,8 +319,7 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  <div class="wrap nav-in">
   <a class="nav-logo" href="#haut" aria-label="Atout Clim 63, retour en haut"><img src="img/logo.webp" width="346" height="99" alt="Atout Clim 63, service de chauffage et de climatisation"></a>
   <a class="l" href="#prestations">Prestations</a>
-  <a class="l" href="#guide">Vos besoins</a>
-  <a class="l" href="#zone">Zone</a>
+    <a class="l" href="#zone">Zone</a>
   <a class="l" href="#contact">Contact</a>
   <a class="nav-t" href="tel:+33668280963"><svg class="ic" aria-hidden="true"><use href="#p-phone"/></svg>Appeler<span>&nbsp;06 68 28 09 63</span></a>
  </div>
@@ -324,7 +337,7 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
      <p class="hp-p" style="--i:2">Climatisation, pompes à chaleur, chauffe-eau et froid commercial. Installation, entretien et dépannage, toutes marques.</p>
      <div class="hp-b" style="--i:3">
       <a class="btn btn-y" href="mailto:contact@atout-clim63.fr?subject=Demande%20de%20devis&amp;body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20un%20devis%20pour%20%3A%20%0D%0AVille%20%3A%20%0D%0AT%C3%A9l%C3%A9phone%20%3A%20%0D%0A%0D%0AMerci"><svg class="ic" aria-hidden="true"><use href="#p-envelope-simple"/></svg>Demander un devis gratuit</a>
-      <a class="btn btn-o" href="#guide"><svg class="ic" aria-hidden="true"><use href="#p-thermometer-simple"/></svg>Voir les solutions</a>
+      <a class="btn btn-o" href="#prestations"><svg class="ic" aria-hidden="true"><use href="#p-thermometer-simple"/></svg>Voir les prestations</a>
      </div>
     </div>
     <div class="hp-card">
@@ -391,19 +404,13 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  </div>
 </section>
 
-<section class="sec" id="guide" aria-labelledby="gd-t" style="padding-top:0">
- <div class="wrap"><div class="dk">
-  <h2 class="h2 rv" id="gd-t">Vous nous appelez souvent pour…</h2>
-  <p class="lead rv" style="--i:1">Chaque situation a sa solution. Si la vôtre n’y est pas, décrivez-la-nous : la visite sert à ça.</p>
-  <ul class="si-l">
-   <li class="si rv" style="--i:0"><img src="img/pac-09-640.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« Il fait trop chaud dans la maison l’été. »</p><div class="si-r"><b>Climatisation réversible</b><span>Elle rafraîchit l’été et peut aussi chauffer l’hiver.</span><a href="mailto:contact@atout-clim63.fr?subject=Devis%20climatisation">Devis climatisation<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-   <li class="si rv" style="--i:1"><img src="img/pac-04-640.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« Ma chaudière au fioul consomme trop. »</p><div class="si-r"><b>Pompe à chaleur</b><span>Air/eau ou eau/eau, pour réduire la facture de chauffage.</span><a href="mailto:contact@atout-clim63.fr?subject=Devis%20pompe%20%C3%A0%20chaleur">Devis pompe à chaleur<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-   <li class="si rv" style="--i:2"><img src="img/ballon-420.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« Mon chauffe-eau électrique est à changer. »</p><div class="si-r"><b>Chauffe-eau thermodynamique</b><span>Une eau chaude économique, sans panneaux solaires.</span><a href="mailto:contact@atout-clim63.fr?subject=Devis%20chauffe-eau">Devis chauffe-eau<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-   <li class="si rv" style="--i:0"><img src="img/pac-06-560.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« On aimerait se baigner plus longtemps. »</p><div class="si-r"><b>Pac piscine</b><span>Une eau à 28 °C jusqu’à six mois de l’année.</span><a href="mailto:contact@atout-clim63.fr?subject=Devis%20pac%20piscine">Devis pac piscine<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-   <li class="si rv" style="--i:1"><img src="img/froid-520.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« Je dois équiper ou entretenir mon commerce. »</p><div class="si-r"><b>Froid commercial</b><span>Chambre froide, vitrine, armoire réfrigérée, contrat de maintenance.</span><a href="mailto:contact@atout-clim63.fr?subject=Devis%20froid%20commercial">Devis froid commercial<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-   <li class="si rv" style="--i:2"><img src="img/pac-08-560.webp" width="112" height="112" alt="" loading="lazy"><p class="si-q">« Ma clim ou ma vitrine est en panne. »</p><div class="si-r"><b>Dépannage</b><span>Toutes marques, tous modèles. Intervention 24 h/24 et 6 j/7 en cas d’urgence.</span><a href="tel:+33658655282"><svg class="ic" aria-hidden="true"><use href="#p-phone"/></svg>06 58 65 52 82<svg class="ic" aria-hidden="true"><use href="#p-arrow-up-right"/></svg></a></div></li>
-  </ul>
- </div></div>
+<section class="sec it" aria-labelledby="it-t" style="padding-top:0">
+ <div class="wrap">
+  <div class="it-h"><h2 class="h2 rv" id="it-t">Exemples d’interventions</h2><div class="it-n rv" style="--i:1"><button type="button" class="it-b it-b--p" aria-label="Interventions précédentes" aria-controls="it-l"><svg class="ic" aria-hidden="true"><use href="#p-caret-down"/></svg></button><button type="button" class="it-b it-b--n" aria-label="Interventions suivantes" aria-controls="it-l"><svg class="ic" aria-hidden="true"><use href="#p-caret-down"/></svg></button></div></div>
+  <p class="lead rv" style="--i:1">De l’installation au dépannage, ce que nous faisons pour les particuliers et les professionnels.</p>
+  <ul class="it-l rv" id="it-l" tabindex="0" aria-label="Exemples d’interventions (faire défiler)" style="--i:2"><li class="it-c"><img src="img/it-pac.webp" width="420" height="722" alt="Pompe à chaleur air/eau installée devant une maison" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-sun"/></svg>Pompe à chaleur</p><h3>Remplacer une chaudière au fioul</h3><p>Pose d’une pompe à chaleur air/eau et raccordement au chauffage existant.</p></div></li><li class="it-c"><img src="img/it-hydro.webp" width="420" height="722" alt="Raccordements hydrauliques d’une installation de chauffage" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-wrench"/></svg>Installation</p><h3>Raccorder et mettre en service</h3><p>Réseau hydraulique, circulateurs et réglages pour que tout tourne juste.</p></div></li><li class="it-c"><img src="img/it-pro.webp" width="420" height="722" alt="Unité extérieure posée contre la façade d’un bâtiment" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-snowflake"/></svg>Professionnels</p><h3>Équiper des locaux</h3><p>Climatisation et pompes à chaleur pour bureaux, commerces et bâtiments.</p></div></li><li class="it-c"><img src="img/it-depannage.webp" width="420" height="722" alt="Technicien en intervention sur une installation" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-wrench"/></svg>Dépannage</p><h3>Remettre une installation en route</h3><p>Diagnostic et réparation, toutes marques, tous modèles.</p></div></li><li class="it-c"><img src="img/it-ballon.webp" width="420" height="722" alt="Raccordement d’un chauffe-eau" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-drop"/></svg>Eau chaude</p><h3>Changer un chauffe-eau</h3><p>Remplacement d’un ballon électrique par un chauffe-eau thermodynamique.</p></div></li><li class="it-c"><img src="img/it-entretien.webp" width="420" height="722" alt="Pompe à chaleur installée au pied d’un mur" loading="lazy"><div class="it-x"><p class="it-m"><svg class="ic" aria-hidden="true"><use href="#p-clock"/></svg>Entretien</p><h3>Entretenir sa pompe à chaleur</h3><p>Contrôle régulier dans le cadre d’un contrat d’entretien.</p></div></li></ul>
+  <p class="it-f">Photos d’illustration.</p>
+ </div>
 </section>
 
 <section class="sec" aria-labelledby="eg-t" style="padding-top:0">
@@ -461,14 +468,14 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  </div>
 </section>
 
-<section class="sec" aria-labelledby="fq-t" style="padding-top:0">
- <div class="wrap fq">
-  <div class="rv"><h2 class="h2" id="fq-t">Questions fréquentes</h2><p class="lead">Pas trouvé votre réponse ? Appelez le 06 68 28 09 63.</p></div>
-  <div class="fq-l rv" style="--i:1">
-   <details><summary>Intervenez-vous sur un appareil que vous n’avez pas installé ?<svg class="ic" aria-hidden="true"><use href="#p-plus"/></svg></summary><p>Oui : installation et maintenance sur toutes marques, tous modèles et toutes puissances.</p></details>
-   <details><summary>Le devis est-il payant ?<svg class="ic" aria-hidden="true"><use href="#p-plus"/></svg></summary><p>Non, le devis est gratuit pour toute demande d’installation.</p></details>
-   <details><summary>Proposez-vous un contrat d’entretien ?<svg class="ic" aria-hidden="true"><use href="#p-plus"/></svg></summary><p>Oui, pour votre climatiseur réversible ou non, et pour le matériel frigorifique des professionnels.</p></details>
-   <details><summary>Où intervenez-vous ?<svg class="ic" aria-hidden="true"><use href="#p-plus"/></svg></summary><p>Depuis Aubière, à Clermont-Ferrand et ses environs, et sur la région Auvergne.</p></details>
+<section class="sec bq" aria-labelledby="fq-t" style="padding-top:0">
+ <div class="bq-col">
+  <div class="bq-band rv"><h2 id="fq-t">Ces questions vous parlent ?</h2></div>
+  <ul class="bq-st" aria-label="Questions que l’on nous pose souvent"><li style="--i:0;--r:-7deg;left:4px;top:40px" class="rv bq-m"><span class="bq-a" aria-hidden="true">A</span><p>Intervenez-vous sur une clim que vous n’avez pas installée ?</p></li><li style="--i:1;--r:8deg;left:150px;top:160px" class="rv bq-m"><span class="bq-a" aria-hidden="true">B</span><p>Le devis est-il payant ?</p></li><li style="--i:2;--r:10deg;left:455px;top:34px" class="rv bq-m"><span class="bq-a" aria-hidden="true">C</span><p>Ma pompe à chaleur fait du bruit depuis cet hiver, c’est normal ?</p></li><li style="--i:3;--r:0deg;left:470px;top:222px" class="rv bq-m"><span class="bq-a" aria-hidden="true">D</span><p>Proposez-vous un contrat d’entretien ?</p></li><li style="--i:4;--r:-6deg;left:0;top:262px" class="rv bq-m"><span class="bq-a" aria-hidden="true">E</span><p>Ma chambre froide ne descend plus en température, vous pouvez passer ?</p></li><li style="--i:5;--r:0deg;left:372px;top:322px" class="rv bq-m"><span class="bq-a" aria-hidden="true">F</span><p>Quelle pompe à chaleur choisir pour ma maison ?</p></li><li style="--i:6;--r:14deg;left:30px;top:430px" class="rv bq-m bq-p"><span class="bq-a" aria-hidden="true">G</span><p>Vous venez jusqu’à Issoire ?</p></li><li style="--i:7;--r:-10deg;left:445px;top:452px" class="rv bq-m bq-p"><span class="bq-a" aria-hidden="true">H</span><p>Ma vitrine réfrigérée est en panne.</p></li></ul>
+  <div class="bq-band bq-band--b rv">
+   <h2>Vous n’êtes pas le seul</h2>
+   <p>Ce sont les questions qu’on nous pose le plus souvent. Appelez-nous, on vous répond directement.</p>
+   <a class="btn btn-n" href="tel:+33668280963"><svg class="ic" aria-hidden="true"><use href="#p-phone"/></svg>Poser ma question</a>
   </div>
  </div>
 </section>
@@ -513,7 +520,7 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
 <dialog class="ml" id="ml-conf" aria-labelledby="ml-conf-t"><form method="dialog"><button aria-label="Fermer"><svg class="ic" aria-hidden="true" style="width:20px;height:20px"><use href="#p-x"/></svg></button></form><div class="ml-in"><h2 id="ml-conf-t">Confidentialité</h2><h3>Données personnelles</h3><p>Ce site ne comporte aucun formulaire et ne collecte aucune donnée. Lorsque vous nous écrivez ou nous appelez, vos coordonnées servent uniquement à répondre à votre demande et ne sont jamais cédées.</p>
 <h3>Cookies</h3><p>Ce site ne dépose aucun cookie ni outil de mesure d’audience.</p>
 <h3>Vos droits</h3><p>Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à contact@atout-clim63.fr.</p></div></dialog>
-<dialog class="ml" id="ml-credits" aria-labelledby="ml-credits-t"><form method="dialog"><button aria-label="Fermer"><svg class="ic" aria-hidden="true" style="width:20px;height:20px"><use href="#p-x"/></svg></button></form><div class="ml-in"><h2 id="ml-credits-t">Crédits</h2><h3>Photos</h3><p>Unsplash (licence Unsplash) : alpha_innotec, everettp, gottapics, fabiankleiser.</p>
+<dialog class="ml" id="ml-credits" aria-labelledby="ml-credits-t"><form method="dialog"><button aria-label="Fermer"><svg class="ic" aria-hidden="true" style="width:20px;height:20px"><use href="#p-x"/></svg></button></form><div class="ml-in"><h2 id="ml-credits-t">Crédits</h2><h3>Photos</h3><p>Unsplash (licence Unsplash) : alpha_innotec, everettp, gottapics, fabiankleiser, tinkerman, shaker_jpg.</p>
 <h3>Logos et icônes</h3><p>Logos des marques : Simple Icons et Wikimedia Commons. Icônes : Phosphor Icons (licence MIT). Police : Plus Jakarta Sans (licence OFL).</p></div></dialog>
 
 <script>
@@ -523,6 +530,11 @@ dialog.ml::backdrop{background:rgba(10,38,56,.45);-webkit-backdrop-filter:blur(3
  if(RM||!("IntersectionObserver" in window)){L.forEach(function(x){x.classList.add("in")})}
  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting||e.boundingClientRect.top<0){var k=L.indexOf(e.target);for(var j=0;j<=k;j++){if(!L[j].classList.contains("in")){L[j].classList.add("in");io.unobserve(L[j])}}}})},{threshold:0,rootMargin:"0px 0px -8% 0px"});L.forEach(function(x){io.observe(x)})}
  document.querySelectorAll("[data-d]").forEach(function(b){b.addEventListener("click",function(){var d=document.getElementById(b.dataset.d);d.showModal();d.addEventListener("click",function(e){if(e.target===d)d.close()})})});
+ // carrousel interventions
+ var il=document.getElementById("it-l"),ip=document.querySelector(".it-b--p"),inx=document.querySelector(".it-b--n");
+ function ist(){var m=il.scrollWidth-il.clientWidth-4;ip.setAttribute("aria-disabled",il.scrollLeft<4);inx.setAttribute("aria-disabled",il.scrollLeft>m)}
+ function ipas(d){il.scrollBy({left:d*(il.children[0].offsetWidth+16),behavior:RM?"auto":"smooth"})}
+ ip.addEventListener("click",function(){ipas(-1)});inx.addEventListener("click",function(){ipas(1)});il.addEventListener("scroll",ist,{passive:true});ist();
  // onglets accessibles (flèches gauche/droite)
  var tabs=[].slice.call(document.querySelectorAll('[role="tab"]'));
  function sel(t,focus){tabs.forEach(function(b){var on=b===t;b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;var p=document.getElementById(b.getAttribute("aria-controls"));p.hidden=!on;p.classList.toggle("on",on)});if(focus)t.focus();t.scrollIntoView({block:"nearest",inline:"nearest",behavior:RM?"auto":"smooth"})}
