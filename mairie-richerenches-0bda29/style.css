@@ -33,7 +33,9 @@ p{margin:0 0 1em;max-width:68ch}
 /* En-tête */
 .entete{background:var(--blanc);border-bottom:1px solid var(--ligne);position:sticky;top:0;z-index:20}
 .entete .enveloppe{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
-.marque{text-decoration:none;color:var(--truffe);display:flex;flex-direction:column;line-height:1}
+.marque{text-decoration:none;color:var(--truffe);display:flex;align-items:center;gap:12px;line-height:1}
+.marque .nom{display:flex;flex-direction:column}
+.marque img{width:34px;height:auto}
 .marque small{font-size:.78rem;color:var(--doux);letter-spacing:.02em;margin-bottom:4px}
 .marque span{font-family:var(--titre);font-size:1.7rem}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;flex-wrap:wrap}
@@ -200,3 +202,62 @@ form.contact textarea{min-height:150px;resize:vertical}
 .pied li{margin:0 0 7px}
 .pied a{color:var(--texte)}
 .pied .bas{margin-top:36px;padding-top:18px;border-top:1px solid var(--ligne);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--doux);font-size:.88rem}
+
+/* Galeries */
+.mosaique{list-style:none;margin:22px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));grid-auto-rows:220px;grid-auto-flow:dense;gap:12px}
+.mosaique li{position:relative;overflow:hidden;border-radius:var(--rayon);background:var(--pierre)}
+.mosaique li.large{grid-column:span 2}
+.mosaique li.haute{grid-row:span 2}
+@media (max-width:560px){.mosaique{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.mosaique li.large{grid-column:span 2}}
+.mosaique figure{margin:0;height:100%}
+.mosaique a{display:block;height:100%}
+.mosaique img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.mosaique a:hover img{transform:scale(1.03)}
+.mosaique figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;color:#fff;font-size:.86rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(20,14,10,.78))}
+.mosaique figcaption a{display:inline;color:#f0e6d6;height:auto}
+.credit{display:block;font-size:.74rem;opacity:.85;margin-top:2px}
+figure.illu .credit{color:var(--doux)}
+.mosaique.cpa li{background:#f4ecdc;border:8px solid #fff;box-shadow:0 1px 0 var(--ligne),0 10px 24px -16px rgba(40,25,10,.5)}
+.mosaique.cpa img{object-fit:contain;background:#efe6d3}
+.mosaique.cpa figcaption{background:none;position:static;color:var(--doux);padding:6px 2px 0}
+.mosaique.cpa figure{display:flex;flex-direction:column}
+.mosaique.cpa figure a{flex:1;min-height:0}
+.mosaique.cpa{grid-auto-rows:260px}
+
+/* Monuments */
+.monuments{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:20px 0}
+.monuments article{border:1px solid var(--ligne);border-radius:var(--rayon);overflow:hidden;background:#fff}
+.monuments img{width:100%;height:200px;object-fit:cover}
+.monuments article>div{padding:14px 16px}
+.monuments h3{margin:0 0 4px;font-size:1.2rem}
+.monuments p{margin:0;font-size:.96rem;color:var(--doux)}
+
+/* Accueil : patrimoine et région */
+.patri-grille{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+@media (max-width:900px){.patri-grille{grid-template-columns:1fr;gap:28px}}
+.label-fleur{font-size:.95rem;color:var(--vigne);margin-top:16px}
+.patri-photos{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:200px 200px 170px;gap:12px}
+.patri-photos figure{margin:0;position:relative;overflow:hidden;border-radius:var(--rayon)}
+.patri-photos img{width:100%;height:100%;object-fit:cover}
+.patri-photos .p1{grid-row:span 2}
+.patri-photos .p4{grid-column:span 2}
+.patri-photos .p4 img{object-position:center 40%;filter:sepia(.15)}
+.patri-photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;color:#fff;font-size:.82rem;background:linear-gradient(180deg,transparent,rgba(20,14,10,.75))}
+.patri-photos figcaption a{color:#f0e6d6}
+@media (max-width:560px){.patri-photos{grid-template-rows:170px 170px 140px}}
+.region{position:relative;isolation:isolate;min-height:520px;display:flex;align-items:center;color:#fff}
+.region>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.region::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,14,10,.72),rgba(20,14,10,.15) 70%)}
+.region .enveloppe{width:100%}
+.region-texte{max-width:520px;padding:60px 0}
+.region h2{color:#fff}
+.region p{color:#efe7da}
+.region .btn{background:#fff;color:var(--truffe);border-color:#fff}
+
+/* Visionneuse */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;color:#fff}
+dialog.lb::backdrop{background:rgba(15,10,8,.88)}
+dialog.lb img{max-width:100%;max-height:82vh;display:block;margin:0 auto;border-radius:4px}
+dialog.lb p{text-align:center;margin:10px auto 0;font-size:.95rem}
+dialog.lb p a{color:#f0e6d6}
+dialog.lb .fermer{position:absolute;top:8px;right:8px;min-height:44px;padding:8px 14px;border-radius:99px;border:0;background:#fff;color:var(--truffe);font:600 .9rem var(--corps);cursor:pointer}

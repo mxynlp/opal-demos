@@ -51,3 +51,18 @@ if (form) form.addEventListener('submit', e => {
   const corps = `${d.get('message')}\r\n\r\n${d.get('nom')}${d.get('tel') ? '\r\n' + d.get('tel') : ''}`;
   location.href = `mailto:${d.get('service')}?subject=${encodeURIComponent(d.get('objet'))}&body=${encodeURIComponent(corps)}`;
 });
+
+// Visionneuse de photos
+const lb = document.querySelector('dialog.lb');
+if (lb) {
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-lb]'); if (!a) return;
+    e.preventDefault();
+    const img = a.querySelector('img');
+    lb.querySelector('img').src = a.href; lb.querySelector('img').alt = img.alt;
+    lb.querySelector('p').innerHTML = a.closest('figure').querySelector('figcaption')?.innerHTML || '';
+    lb.showModal();
+  });
+  lb.querySelector('.fermer').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+}
