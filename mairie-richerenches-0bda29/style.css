@@ -360,3 +360,37 @@ body{overflow-x:clip}
 .chapitre.sombre,.chapitre.papier{margin:20px 0;padding:64px 0;clip-path:inset(0 -100vmax)}
 .chapitre.sombre{box-shadow:0 0 0 100vmax var(--truffe)}
 .chapitre.papier{box-shadow:0 0 0 100vmax var(--pierre-2)}
+
+/* ===== v4 : photos et couleur douce ===== */
+.credit-tete{position:absolute;right:20px;bottom:8px;margin:0;font-size:.72rem;color:#e8dccb}
+.credit-tete .credit{display:inline}
+.credit-tete a{color:#e8dccb}
+.titre-page.photo{padding:150px 0 44px}
+.fiche.photo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.fiche.photo img{width:100%;height:150px;object-fit:cover}
+.fiche.photo>div{padding:16px 20px 18px}
+figure.bandeau{margin:0 0 18px;position:relative;border-radius:var(--rayon);overflow:hidden}
+figure.bandeau img{width:100%;height:220px;object-fit:cover}
+figure.bandeau figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 10px;color:#fff;font-size:.9rem;background:linear-gradient(180deg,transparent,rgba(20,14,10,.75))}
+figure.bandeau figcaption a{color:#f0e6d6}
+.contenu figure.illu img{border-radius:var(--rayon);width:100%;height:100%;max-height:300px;object-fit:cover}
+
+/* Couleur : vert vigne et ocre, par touches */
+.contenu>section>h2,.plein section>h2{display:flex;align-items:center;gap:12px}
+.contenu>section>h2::before{content:"";width:6px;height:.9em;border-radius:3px;background:var(--or);flex:none}
+.contenu>section:nth-child(even)>h2::before{background:var(--vigne)}
+.sommaire ul{border-left-color:var(--or)}
+.sommaire a:hover{color:var(--vigne)}
+.fiche{border-top:3px solid var(--vigne-clair)}
+.fiche:hover{border-top-color:var(--vigne)}
+.fiches .fiche:nth-child(3n+2){background:#fbf8f1}
+.acc summary small{background:var(--vigne-clair);color:var(--vigne)}
+.acc[open]{border-color:var(--vigne)}
+.acc[open] summary{background:var(--vigne-clair)}
+.carte-mairie{background:var(--vigne-clair)}
+.elus.principaux li{background:#fbf8f1}
+.annuaire tbody tr:nth-child(even){background:#fbf8f1}
+.titre-page:not(.photo){background:linear-gradient(120deg,var(--pierre),var(--vigne-clair))}
+.liste-guichet.tuiles li:nth-child(4n+1){border-left:3px solid var(--or)}
+.liste-guichet.tuiles li:nth-child(4n+3){border-left:3px solid var(--vigne)}
+figure.bandeau img{object-position:center 65%}
