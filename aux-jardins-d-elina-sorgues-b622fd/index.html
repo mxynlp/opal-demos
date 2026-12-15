@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="fr">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aux Jardins d'Elina | Paysagiste à Sorgues (Vaucluse)</title>
+<meta name="description" content="Guillaume Dondero, artisan paysagiste à Sorgues depuis 2006 : création de jardins, entretien, élagage et études 3D, pour particuliers et professionnels, jusqu'à 100 km autour de Sorgues."><meta property="og:image" content="og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%279%27 fill=%27%23cff07c%27/%3E%3Cpath d=%27M24 8C12 8 8 15 9 23l-2 2 1.5 1.5 2-2C18 26 25 20 24 8Z%27 fill=%27%231d2e1e%27/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="stylesheet" href="fonts/polices.css">
+<style>
+:root{--lime:#cff07c;--lime2:#e6f8bd;--vert:#1d2e1e;--vert2:#1e7317;--vert3:#2f5a1f;--nuit:#16272e;--gris:#f6f6f6;--txt:#161816;--mut:#5f625e;--ease:cubic-bezier(.16,1,.3,1);--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.ic{width:1em;height:1em;flex:none;fill:currentColor}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #7cc242;outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--vert);color:#fff;padding:12px 18px;border-radius:99px;text-decoration:none;font:600 14px Montserrat,sans-serif}.skip:focus{top:16px}
+.wrap{max-width:1136px;margin:0 auto}
+.k{display:flex;align-items:center;gap:7px;font:500 12px/1 Montserrat,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#2b2b2b}
+.k::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--vert2)}
+.h2{font:400 44px/1 Montserrat,sans-serif;letter-spacing:-.02em;color:#141414}
+.h2 em{display:block;font:italic 400 1.02em/1 var(--serif);letter-spacing:-.01em;padding-bottom:.06em}
+/* boutons */
+.bl{display:inline-flex;align-items:center;gap:22px;height:58px;padding:0 6px 0 22px;border-radius:99px;background:var(--lime);color:#1b2a12;text-decoration:none;font:600 13.5px/1 Montserrat,sans-serif;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.bl i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--vert);color:var(--lime);font-size:18px;transition:transform .45s var(--ease)}
+.bl:hover{transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(120,170,40,.8)}.bl:hover i{transform:rotate(45deg)}.bl:active{transform:scale(.98)}
+.lk{display:inline-flex;align-items:center;gap:3px;min-height:44px;font:600 13px/1 Montserrat,sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.lk .ic{font-size:13px;transition:transform .3s var(--ease)}.lk:hover .ic{transform:translate(2px,-2px)}
+
+/* ===== HERO ===== */
+.hero{position:relative;z-index:30;margin:15px;height:775px;border-radius:22px;overflow:hidden;color:#fff;isolation:isolate}
+.hero__ph{position:absolute;inset:0;z-index:-2}
+.hero__ph::after{content:"";position:absolute;inset:0;background:rgba(70,150,30,.32);mix-blend-mode:soft-light}
+.hero__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(1.22) saturate(1.25)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,28,14,.05) 0%,rgba(14,30,16,.08) 40%,rgba(16,36,22,.55) 68%,rgba(20,39,46,.96) 100%),linear-gradient(90deg,rgba(10,26,12,.5) 0%,rgba(10,26,12,.22) 42%,rgba(10,26,12,0) 66%)}
+.nav{position:absolute;z-index:20;left:103px;right:105px;top:17px;height:76px;display:flex;align-items:center;gap:20px;padding:0 10px 0 17px;background:#fff;border-radius:16px;color:#1b1b1b;box-shadow:0 10px 30px -18px rgba(0,0,0,.4);transition:transform .5s var(--ease),box-shadow .4s}
+.nav.fixe{position:fixed;left:118px;right:120px;top:12px;transform:none;box-shadow:0 18px 40px -20px rgba(10,30,10,.45)}
+.nav.cache{transform:translateY(-130%)}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;min-height:44px}
+.logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:var(--lime);color:var(--vert);font-size:22px}
+.logo span{font:800 15px/.92 Montserrat,sans-serif;letter-spacing:-.01em;color:#2c5a12;text-transform:uppercase}
+.logo span small{display:block;font-size:15px;color:#1b2a12}
+.nav ul{display:flex;align-items:center;gap:4px;list-style:none;margin:0 0 0 60px;padding:0;white-space:nowrap}
+.nav ul a{display:flex;align-items:center;gap:3px;height:44px;padding:0 10px;border-radius:99px;font:500 13px/1 Montserrat,sans-serif;text-decoration:none;color:#222;transition:background .25s}
+.nav ul a:hover{background:#f1f5e8}
+.nav ul a[aria-current]{background:var(--lime);height:30px;padding:0 14px;margin:0 4px}
+.nav ul .ic{font-size:11px}
+.nav__tel{white-space:nowrap;margin-left:auto;display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.nav__tel i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--vert);font-size:19px}
+.nav__tel span{font:400 12.5px/1.25 Montserrat,sans-serif;color:#6a6a6a}.nav__tel b{display:block;font-weight:500;color:#1f1f1f;font-size:13.5px}
+.nav__cta{white-space:nowrap;display:inline-flex;align-items:center;gap:20px;height:58px;padding:0 6px 0 22px;margin-left:14px;border-radius:99px;background:var(--vert);color:#fff;text-decoration:none;font:600 13.5px/1 Montserrat,sans-serif;transition:transform .35s var(--ease)}
+.nav__cta i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--lime);color:var(--vert);font-size:17px;transition:transform .45s var(--ease)}
+.nav__cta:hover{transform:translateY(-1px)}.nav__cta:hover i{transform:rotate(45deg)}
+.burger{display:none}
+.hero__c{position:absolute;left:103px;top:205px;width:560px}
+.note{display:flex;align-items:center;gap:12px}
+.note__l{display:flex}.note__l span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.9)}.note__l span+span{margin-left:-10px}.note__l svg{width:22px;height:22px}
+.note p{font:500 13px/1.25 Montserrat,sans-serif}.note .st{display:flex;gap:2px;color:#f6b93b;font-size:13px;margin-bottom:3px}
+.note small{display:block;font-weight:400;font-size:12px;color:#e3eadf}
+.tags{display:flex;gap:9px;margin-top:40px;list-style:none;padding:0}
+.tags li{padding:6px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:400 11px/1 Montserrat,sans-serif}
+.hero h1{margin-top:18px;font:500 62px/1 Montserrat,sans-serif;letter-spacing:-.025em}
+.hero h1 em{font:italic 500 1.03em/1 var(--serif);letter-spacing:-.01em}
+.hero__p{margin-top:18px;max-width:500px;font:400 16.5px/1.38 Montserrat,sans-serif;color:#eef2ea}
+.hero__b{display:flex;align-items:center;gap:26px;margin-top:30px}
+.hero .hero__b .lk{color:#fff}
+.garant{position:absolute;right:105px;top:425px;text-align:right;font:400 12.5px/1.32 Montserrat,sans-serif;color:#eef2ea;list-style:none;margin:0;padding:0}
+.garant .ic{display:block;margin:0 0 6px auto;font-size:22px;color:var(--lime)}
+.verre{position:absolute;right:105px;top:517px;width:363px;height:158px;display:flex;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;border-radius:14px;background:rgba(92,110,80,.42);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.verre__t{min-width:0}.verre__t b{display:block;margin-top:14px;font:500 27px/1 Montserrat,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.verre__t span{display:block;margin-top:9px;font:400 11.5px/1.2 Montserrat,sans-serif;color:#e5ecdf}
+.canaux{display:flex;margin-top:14px}.canaux span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.7)}.canaux span+span{margin-left:-7px}.canaux svg{width:20px;height:20px}
+.verre__ph{position:relative;width:180px;flex:none;border-radius:10px;overflow:hidden;display:block}
+.verre__ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.verre__ph:hover img{transform:scale(1.07)}
+.verre__ph i{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lime);color:var(--vert);font-size:17px;box-shadow:0 0 0 6px rgba(207,240,124,.3)}
+
+/* ===== CANAUX (bandeau) ===== */
+.band{height:112px;margin-top:6px;display:flex;align-items:center}
+.band ul{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:1260px;margin:0 auto;padding:0 30px;list-style:none}
+.band li{display:flex;align-items:center;gap:10px;color:#4a4a4a;filter:grayscale(1);opacity:.85;transition:opacity .3s,filter .3s}
+.band li:hover{filter:none;opacity:1}
+.band li .ic{font-size:38px}
+.band li span{font:600 21px/1 Montserrat,sans-serif;letter-spacing:-.01em}.band li span small{display:block;font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#777;margin-top:3px}
+
+/* ===== A PROPOS ===== */
+.apropos{padding:53px 0 0}
+.apropos .wrap{display:grid;grid-template-columns:304px 1fr;column-gap:84px}
+.apropos__g .k{margin-bottom:15px}
+.apropos__ph{height:225px;border-radius:16px;overflow:hidden}.apropos__ph img{width:100%;height:100%;object-fit:cover}
+.reseaux{display:flex;gap:4px;margin-top:12px}.reseaux a{display:grid;place-items:center;width:32px;height:32px;font-size:20px;color:#222}
+.reseaux a:hover{color:var(--vert2)}
+.apropos__t{padding-top:3px}
+.apropos__t p{font:400 27px/1.37 Inter,sans-serif;letter-spacing:-.012em;color:#151515;max-width:750px}
+.apropos__t .hero__b{margin-top:26px}
+
+/* ===== SERVICES ===== */
+.services{padding:104px 0 84px}
+.sv-hd{display:flex;justify-content:space-between;align-items:flex-start}
+.sv-hd .h2{margin-top:13px}
+.sv-dr{text-align:right;display:grid;justify-items:end;gap:34px;padding-top:4px}
+.sv-dr p{font:400 13.5px/1.55 Montserrat,sans-serif;color:#555;max-width:31ch}
+.fl{display:flex;gap:8px}
+.fl button{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #cfcfcf;background:#fff;color:#222;font-size:15px;cursor:pointer;transition:background .25s,transform .3s var(--ease)}
+.fl button+button{background:var(--vert);border-color:var(--vert);color:#fff}
+.fl button:hover{transform:scale(1.06)}.fl button:disabled{opacity:.4;cursor:default;transform:none}
+.piste{display:flex;gap:25px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:152px;padding:0 152px 6px;margin-top:70px;list-style:none;scrollbar-width:none}
+.piste::-webkit-scrollbar{display:none}
+.sc{position:relative;flex:0 0 362px;height:458px;border-radius:18px;overflow:hidden;scroll-snap-align:start;color:#fff;isolation:isolate}
+.sc>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.sc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,40,14,.08) 0%,rgba(20,40,14,.12) 45%,rgba(22,48,16,.82) 78%,rgba(22,48,16,.9) 100%)}
+.sc:hover>img{transform:scale(1.06)}
+.sc__cat{position:absolute;left:24px;top:28px;padding:5px 10px;border-radius:6px;background:rgba(80,80,70,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:500 10.5px/1 Montserrat,sans-serif;color:#eee}
+.sc__ic{position:absolute;right:24px;top:24px;display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#fff;color:#1d2e1e;font-size:24px;transition:transform .5s var(--ease)}
+.sc:hover .sc__ic{transform:rotate(-12deg)}
+.sc__b{position:absolute;left:25px;right:25px;bottom:25px}
+.sc h3{font:600 24px/1.1 Montserrat,sans-serif;letter-spacing:-.01em}
+.sc p{margin-top:14px;font:400 12.5px/1.45 Montserrat,sans-serif;color:#e3e9df;max-width:30ch}
+.sc a{display:inline-flex;align-items:center;gap:22px;height:56px;margin-top:22px;padding:0 6px 0 21px;border-radius:99px;background:#fff;color:#1d1d1d;text-decoration:none;font:500 12.5px/1 Montserrat,sans-serif;transition:transform .35s var(--ease)}
+.sc a i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--vert);color:#fff;font-size:16px;transition:transform .45s var(--ease)}
+.sc a:hover{transform:translateY(-2px)}.sc a:hover i{transform:rotate(45deg)}
+
+/* ===== METHODE (composant etapes-illustrees, adapté) ===== */
+.eil{--eil-g:#1d2e1e;--eil-g2:#2f6a1c;background:var(--gris);padding:100px 0 110px;font-family:Montserrat,system-ui,sans-serif;color:#141414}
+.eil-hd{display:grid;grid-template-columns:1fr auto;align-items:start;gap:24px}
+.eil h2{margin-top:15px}
+.eil-dr{display:grid;justify-items:end;gap:30px;text-align:right}
+.eil-dr p{font-size:13.5px;line-height:1.55;color:#6a6a6a;max-width:39ch}
+.eil-dr a{display:grid;place-items:center;width:34px;height:52px;border-radius:99px;background:var(--eil-g);color:#fff;font-size:17px;box-shadow:0 6px 14px -6px rgba(29,46,30,.6);transition:translate .3s var(--ease)}
+.eil-dr a:hover{translate:0 3px}
+.eil-g{list-style:none;margin:50px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:380px 380px;gap:25px}
+.eil-c{position:relative;background:#fff;border-radius:20px;overflow:hidden;padding:30px 32px 0;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.15);transition:translate .35s var(--ease),box-shadow .35s var(--ease)}
+.eil-n{font-size:16px;color:#555;font-weight:400}
+.eil-c h3{margin-top:14px;font-size:27px;font-weight:500;line-height:1.02;letter-spacing:-.015em;max-width:14ch}
+.eil-c p{margin-top:16px;font:400 13.5px/1.45 Inter,sans-serif;color:#5f5f5f;max-width:34ch}
+.eil-c--1{grid-row:1/3}
+.eil-c--1 .eil-ph{position:absolute;left:0;right:0;bottom:0;height:68%}
+.eil-c--1 .eil-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.55) 14%,rgba(255,255,255,0) 36%)}
+.eil-ph img{width:100%;height:100%;object-fit:cover}
+.eil-sch{position:absolute;left:0;right:0;bottom:-8px;height:200px}
+.eil-sch svg{width:100%;height:100%}
+.eil-c--3 .eil-ph{position:absolute;left:0;right:0;bottom:0;height:156px;border-radius:20px;overflow:hidden}
+.eil-c--4{grid-column:2/4;color:#fff;background:#5a7440}
+.eil-c--4>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;filter:blur(3px) saturate(.8);transform:scale(1.05)}
+.eil-c--4::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(62,92,40,.94) 0%,rgba(84,112,58,.78) 45%,rgba(140,165,100,.4) 100%)}
+.eil-c--4>div:not(.eil-cl){position:relative;z-index:1}
+.eil-c--4 .eil-n{color:#e6eedd}
+.eil-eng{display:inline-block;margin-top:16px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);border-radius:99px;padding:5px 12px;font-size:11.5px;color:#fff}
+.eil-c--4 h3{margin-top:18px;max-width:16ch}.eil-c--4 p{color:#e7eedf;max-width:34ch}
+.eil-cl{position:absolute;z-index:2;right:150px;top:150px;width:240px;background:#fffdf8;border-radius:12px;padding:20px 20px 24px;color:#1d1d1d;transform:rotate(-5deg);box-shadow:0 24px 40px -14px rgba(0,0,0,.45)}
+.eil-cl b{display:block;font:600 21px/1.05 var(--serif);letter-spacing:-.01em}
+.eil-cl small{display:block;margin-top:8px;font-size:11px;color:#6f6f6f;line-height:1.4}
+.eil-cl ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.eil-cl li{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500}
+.eil-cl li i{display:grid;place-items:center;width:20px;height:20px;border-radius:4px;background:#2f6a1c;color:#fff;font-size:12px}
+.eil-cl li:last-child i{background:#fff;border:1.5px solid #bbb}
+.eil-sc{position:absolute;right:-26px;top:-30px;width:74px;height:74px;border-radius:50%;border:2px dashed #2f6a1c;display:grid;place-items:center;background:#f6fbef;color:#2f6a1c;font-size:30px;transform:rotate(8deg)}
+
+/* ===== REALISATIONS ===== */
+.real{padding:110px 0 30px}
+.real__hd{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.real__hd p{font:400 13.5px/1.55 Montserrat,sans-serif;color:#555;max-width:36ch;text-align:right}
+.bento{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:260px 260px;gap:25px;margin-top:50px}
+.bento figure{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#e9ece6}
+.bento figure:first-child{grid-row:1/3}
+.bento figure:nth-child(4){grid-column:2/4}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figcaption{position:absolute;left:14px;bottom:14px;padding:8px 13px;border-radius:99px;background:rgba(255,255,255,.92);font:500 12px/1 Montserrat,sans-serif;color:#1d1d1d}
+.real__n{margin-top:16px;font:400 12px/1.4 Montserrat,sans-serif;color:#777}
+
+/* ===== SAISONS (onglets) ===== */
+.saisons{padding:100px 0}
+.sa{display:grid;grid-template-columns:1fr 1.05fr;gap:25px;margin-top:50px}
+.sa__tabs{display:flex;gap:8px;flex-wrap:wrap}
+.sa__tabs button{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:99px;border:1px solid #d9dcd5;background:#fff;font:500 13.5px/1 Montserrat,sans-serif;color:#222;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.sa__tabs button .ic{font-size:17px}
+.sa__tabs button[aria-selected=true]{background:var(--vert);border-color:var(--vert);color:#fff}
+.sa__tabs button[aria-selected=true] .ic{color:var(--lime)}
+.sa>div:first-child{display:flex;flex-direction:column}.sa__p{flex:1;margin-top:26px;padding:34px;border-radius:20px;background:var(--gris);min-height:300px}
+.sa__p h3{font:500 25px/1.1 Montserrat,sans-serif;letter-spacing:-.015em}
+.sa__p ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.sa__p li{display:flex;gap:12px;font:400 15px/1.45 Inter,sans-serif;color:#333}
+.sa__p li i{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--lime);color:var(--vert);font-size:13px;margin-top:-1px}
+.sa__p[hidden]{display:none}.sa__p .bl{margin-top:30px}
+.sa__p.on{animation:sa-in .6s var(--ease)}
+@keyframes sa-in{from{opacity:0;transform:translateY(10px)}}
+.sa__ph{position:relative;border-radius:20px;overflow:hidden;min-height:420px}
+.sa__ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s var(--ease),transform 1.2s var(--ease);transform:scale(1.04)}
+.sa__ph img.on{opacity:1;transform:none}
+.sa__ph p{position:absolute;left:18px;right:18px;bottom:18px;padding:16px 18px;border-radius:14px;background:rgba(29,46,30,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:500 14px/1.4 Montserrat,sans-serif}
+
+
+.avis{background:var(--gris);padding:100px 0}
+.avis .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.avis__g p.d{margin-top:20px;font:400 15px/1.55 Inter,sans-serif;color:#555;max-width:40ch}
+.gbadge{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding:12px 18px 12px 12px;border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04),0 16px 30px -22px rgba(0,0,0,.3)}
+.gbadge svg.lg{width:30px;height:30px}
+.st{display:flex;gap:2px;color:#f2b51f;font-size:15px}
+.gbadge b{display:block;font:600 13px/1.2 Montserrat,sans-serif}.gbadge small{font:400 11.5px/1.2 Montserrat,sans-serif;color:#777}
+.avis__l{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.av{margin:0;padding:26px;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.18)}
+.av:nth-child(2){margin-top:60px}.av:nth-child(3){margin-top:-38px}
+.av blockquote{margin:14px 0 0;font:400 15px/1.5 Inter,sans-serif;color:#222}
+.av footer{display:flex;align-items:center;gap:11px;margin-top:20px}
+.av footer img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.av footer b{display:block;font:600 13px/1.2 Montserrat,sans-serif}.av footer small{font:400 12px/1.2 Montserrat,sans-serif;color:#777}
+.mention{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:99px;background:#eef3e4;font:500 11px/1.2 Montserrat,sans-serif;color:#3c5a1c}
+
+/* ===== FAQ ===== */
+.faq{padding:110px 0}
+.faq .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}
+.faq__aide{margin-top:34px;padding:24px;border-radius:18px;background:var(--vert);color:#fff;position:relative;overflow:hidden}
+.faq__aide::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(207,240,124,.35),transparent 70%)}
+.faq__aide p{font:500 17px/1.35 Montserrat,sans-serif}.faq__aide small{display:block;margin-top:8px;font:400 13px/1.45 Inter,sans-serif;color:#cfd9c8}
+.faq__aide .bl{margin-top:20px}
+.qa{border-bottom:1px solid #e4e6e1}
+.qa:first-child{border-top:1px solid #e4e6e1}
+.qa summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:14px 0;cursor:pointer;font:500 18px/1.3 Montserrat,sans-serif;letter-spacing:-.01em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:var(--gris);font-size:16px;transition:transform .45s var(--ease),background .3s}
+.qa[open] summary i{transform:rotate(45deg);background:var(--lime)}
+.qa__r{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.qa[open] .qa__r{grid-template-rows:1fr}
+.qa__r>div{overflow:hidden}
+.qa__r p{padding:0 60px 24px 0;font:400 15px/1.6 Inter,sans-serif;color:#555}
+
+/* ===== CONTACT ===== */
+.contact{margin:0 15px;border-radius:22px;overflow:hidden;position:relative;isolation:isolate;color:#fff;padding:90px 0}
+.contact>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,32,16,.92) 0%,rgba(18,38,26,.84) 50%,rgba(20,39,46,.7) 100%)}
+.contact .wrap{display:grid;grid-template-columns:1fr 470px;gap:70px;align-items:center}
+.contact .k{color:#e8efe2}.contact .k::before{background:var(--lime)}
+.contact h2{margin-top:15px;font:500 50px/1.02 Montserrat,sans-serif;letter-spacing:-.025em}
+.contact h2 em{font:italic 500 1.03em/1 var(--serif)}
+.contact__p{margin-top:20px;font:400 16px/1.5 Montserrat,sans-serif;color:#e3eadf;max-width:42ch}
+.coord{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:12px}
+.coord a,.coord span{display:inline-flex;align-items:center;gap:12px;min-height:44px;font:500 15px/1.2 Montserrat,sans-serif;text-decoration:none}
+.coord i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:18px;color:var(--lime)}
+.form{padding:30px;border-radius:20px;background:#fff;color:#1b1b1b;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.form h3{font:600 20px/1.2 Montserrat,sans-serif}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:grid;gap:6px;margin-top:16px;font:500 13px/1.2 Montserrat,sans-serif;color:#2a2a2a}
+.form input,.form select,.form textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid #c9ccc5;background:#fafaf8;font:400 15px/1.3 Inter,sans-serif;color:#1b1b1b}
+.form textarea{min-height:96px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid #b5e06a;outline-offset:1px;border-color:#7cae3b}
+.form .bl{margin-top:20px;width:100%;justify-content:space-between}
+.form .aide{margin-top:12px;font:400 12px/1.4 Inter,sans-serif;color:#5f625e}
+.err{color:#a32b1c;font:500 12px/1.3 Inter,sans-serif}
+
+/* ===== PIED ===== */
+.pied{padding:70px 0 30px}
+.pied .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.pied p.d{margin-top:16px;font:400 14px/1.55 Inter,sans-serif;color:#555;max-width:34ch}
+.pied h3{font:600 13px/1 Montserrat,sans-serif;color:#141414}
+.pied ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:2px}
+.pied ul a,.pied ul span{display:inline-flex;align-items:center;min-height:36px;font:400 14px/1.3 Inter,sans-serif;color:#444;text-decoration:none}
+.pied ul a:hover{color:var(--vert2)}
+.pied__bas{max-width:1136px;margin:50px auto 0;padding-top:22px;border-top:1px solid #e6e8e3;display:flex;justify-content:space-between;gap:20px;font:400 12.5px/1.4 Inter,sans-serif;color:#6b6e69}
+.flot{position:fixed;right:18px;bottom:18px;z-index:40;display:none;align-items:center;gap:8px;height:52px;padding:0 18px 0 8px;border-radius:99px;background:var(--vert);color:#fff;text-decoration:none;font:600 14px/1 Montserrat,sans-serif;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+.flot svg{width:36px;height:36px}
+
+/* ===== MOUVEMENT ===== */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .hero .hi{opacity:0;transform:translateY(18px);animation:hi 1s var(--ease) forwards;animation-delay:calc(.15s + var(--i,0)*110ms)}
+@keyframes hi{to{opacity:1;transform:none}}
+.hero__ph img{animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.verre__ph i{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 11px rgba(207,240,124,0)}}
+.eil-c:hover{translate:0 -6px;box-shadow:0 1px 2px rgba(0,0,0,.03),0 36px 54px -30px rgba(0,0,0,.32)}
+.eil-ph img{transition:scale 1s var(--ease)}.eil-c:hover .eil-ph img{scale:1.06}
+.eil-rg1,.eil-rg2{transform-box:fill-box;transform-origin:center;animation:eil-p 4.5s ease-in-out infinite}.eil-rg2{animation-delay:-2.2s}
+@keyframes eil-p{50%{scale:1.06;opacity:.45}}
+.eil-path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s var(--ease) .6s}.eil-c.in .eil-path,html:not(.js) .eil-path{stroke-dashoffset:0}
+.eil-cl{animation:flo 7s ease-in-out infinite}@keyframes flo{50%{translate:0 -9px}}
+.eil-dr a .ic{animation:bas 2.4s ease-in-out infinite}@keyframes bas{50%{translate:0 3px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .hero .hi{opacity:1;transform:none}.eil-path{stroke-dashoffset:0}}
+
+/* ===== TABLETTE / MOBILE ===== */
+@media (max-width:1240px){
+ .nav{left:24px;right:24px}.nav.fixe{left:20px;right:20px}.nav ul{margin-left:20px}
+ .hero__c{left:40px}.garant,.verre{right:40px}
+ .wrap{padding:0 32px}.piste{padding:0 32px 6px;scroll-padding-left:32px}
+}
+@media (max-width:1060px){
+ .nav ul,.nav__tel{display:none}
+ .burger{display:grid;place-items:center;width:48px;height:48px;margin-left:auto;border-radius:50%;border:1px solid #e1e3de;background:#fff;font-size:22px;color:#1b1b1b;cursor:pointer}
+ .nav__cta{margin-left:6px}
+ .nav.ouvert ul{display:flex;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;margin:0;padding:10px;background:#fff;border-radius:16px;box-shadow:0 24px 40px -20px rgba(0,0,0,.45)}
+ .nav.ouvert ul a{height:48px;padding:0 16px;font-size:15px}.nav.ouvert ul a[aria-current]{height:48px;margin:0}
+ .hero{height:auto;min-height:min(100svh,860px);padding:130px 24px 24px;display:flex;flex-direction:column}
+ .hero__c,.garant,.verre{position:static;width:auto}
+ .garant{text-align:left;margin-top:36px;display:flex;flex-wrap:wrap;gap:6px 18px}.garant .ic{display:none}
+ .garant li{display:flex;align-items:center;gap:6px}.garant li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime)}
+ .verre{margin-top:22px;max-width:420px}
+ .apropos .wrap,.avis .wrap,.faq .wrap,.contact .wrap{grid-template-columns:1fr;gap:34px}
+ .apropos__g{display:grid;grid-template-columns:1fr;max-width:420px}
+ .eil-hd{grid-template-columns:1fr}.eil-dr{justify-items:start;text-align:left;gap:16px}
+ .eil-g{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .eil-c--1{grid-row:auto;grid-column:1/3;min-height:520px}.eil-c--4{grid-column:1/3;min-height:430px}.eil-c--2,.eil-c--3{min-height:380px}
+ .sa{grid-template-columns:1fr}.sa__ph{min-height:320px}
+ .bento{grid-template-columns:1fr 1fr;grid-template-rows:300px 220px 220px}.bento figure:first-child{grid-row:auto;grid-column:1/3}.bento figure:nth-child(4){grid-column:1/3}
+ .pied .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+ body{font-size:15px}
+ .hero{margin:8px;border-radius:18px;padding:112px 18px 18px}
+ .nav{left:10px;right:10px;top:10px;height:66px;padding:0 8px 0 10px;gap:8px;border-radius:14px}.nav.fixe{left:8px;right:8px;top:8px}
+ .nav__cta{height:48px;padding:0 4px 0 14px;gap:10px;font-size:12.5px;margin-left:0}.nav__cta i{width:38px;height:38px}.nav__cta span{display:none}
+ .nav__cta::before{content:"Devis"}
+ .burger{width:44px;height:44px}
+ .logo b{width:36px;height:36px;font-size:19px}.logo span,.logo span small{font-size:13px}
+ .tags{margin-top:26px;flex-wrap:wrap}
+ .hero h1{font-size:42px;line-height:1.02}
+ .hero__p{font-size:15.5px}
+ .hero__b{flex-wrap:wrap;gap:14px 20px;margin-top:28px}
+ .verre{height:auto;flex-direction:column;padding:14px}.verre__ph{width:100%;height:150px}
+ .band{height:auto;padding:36px 0}
+ .band ul{flex-wrap:wrap;justify-content:center;gap:22px 30px;padding:0 18px}.band li .ic{font-size:26px}.band li span{font-size:16px}
+ .wrap{padding:0 18px}
+ .apropos__t p{font-size:20px;line-height:1.42}
+ .h2{font-size:34px}
+ .services{padding:80px 0}
+ .sv-hd{flex-direction:column;gap:20px}.sv-dr{text-align:left;justify-items:start;gap:18px}
+ .piste{margin-top:36px;padding:0 18px 6px;scroll-padding-left:18px;gap:14px}
+ .sc{flex-basis:82vw;height:430px}
+ .eil{padding:76px 0}
+ .eil-g{grid-template-columns:1fr;gap:14px;margin-top:34px}
+ .eil-c{padding:28px 24px 0}.eil-c--1,.eil-c--4{grid-column:auto}.eil-c--1{min-height:470px}.eil-c--2{min-height:360px}
+ .eil-c h3{font-size:22px}
+ .eil-c--3{min-height:0}.eil-c--3 .eil-ph,.eil-c--1 .eil-ph{position:relative;height:190px;margin:22px -24px 0}.eil-c--1 .eil-ph{height:250px}.eil-c--1 .eil-ph::after{display:none}.eil-c--1,.eil-c--2{min-height:0}.eil-c--2 .eil-sch{position:relative;bottom:auto;height:180px;margin:0 -24px}
+ .eil-c--4{min-height:560px}.eil-cl{right:auto;left:24px;top:auto;bottom:34px;width:min(240px,72%)}.eil-sc{right:-14px}
+ .real{padding:80px 0 20px}.real__hd{flex-direction:column;align-items:start}.real__hd p{text-align:left}
+ .bento{grid-template-columns:1fr;grid-template-rows:none;gap:14px;margin-top:30px}.bento figure{height:230px}.bento figure:first-child,.bento figure:nth-child(4){grid-column:auto;height:280px}
+ .saisons{padding:76px 0}.sa{margin-top:30px}.sa__p{padding:24px}.sa__tabs button{padding:0 14px;height:44px}
+ .avis{padding:76px 0}.avis__l{grid-template-columns:1fr}.av:nth-child(2),.av:nth-child(3){margin-top:0}
+ .faq{padding:76px 0}.qa summary{font-size:16px}.qa__r p{padding-right:0}
+ .contact{margin:0 8px;padding:60px 0;border-radius:18px}.contact h2{font-size:36px}.form{padding:22px}.form .row{grid-template-columns:1fr;gap:0}
+ .pied .wrap{grid-template-columns:1fr;gap:28px}.pied__bas{flex-direction:column;padding:22px 18px 0;margin-top:30px}
+ .flot{display:inline-flex}
+}
+
+.band li a{display:flex;align-items:center;gap:inherit;color:inherit;text-decoration:none}
+.aa{padding:110px 0;background:var(--gris)}
+.aa .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.aa__t p:not(.k){color:var(--mut);margin-top:18px;max-width:40ch;font:400 15px/1.6 Inter,sans-serif}
+.aa__ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.aa__ch button{height:46px;padding:0 20px;border-radius:99px;border:1px solid #d9dcd5;background:#fff;font:600 13px/1 Montserrat,sans-serif;color:var(--txt);cursor:pointer}
+.aa__ch button[aria-pressed=true]{background:var(--vert);border-color:var(--vert);color:#fff}
+.cmp{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:800/598;--p:50%;user-select:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .cmp__ap{clip-path:inset(0 0 0 var(--p))}
+.cmp__l{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.cmp__l i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--lime);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.cmp__l .ic{width:14px;height:14px;color:var(--vert)}
+.cmp__e{position:absolute;top:16px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.92);font:600 12px/1 Montserrat,sans-serif;pointer-events:none}
+.cmp__e--g{left:16px}.cmp__e--d{right:16px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp:has(input:focus-visible){outline:3px solid var(--vert2);outline-offset:4px}
+.d3{padding:0 0 110px}
+.d3__g{background:var(--vert);border-radius:34px;padding:64px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;color:#e9efe2}
+.d3 .k{color:var(--lime)}
+.d3 .h2{color:#fff}.d3 .h2 em{color:var(--lime)}
+.d3__g p:not(.k){margin:18px 0 28px;color:#c9d3c2;font:400 15px/1.65 Inter,sans-serif;max-width:46ch}
+.d3__v{position:relative;padding-bottom:22%}
+.d3__v img{border-radius:20px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.d3__v img+img{position:absolute;right:-18px;bottom:0;width:58%;border:5px solid var(--vert)}
+@media(max-width:700px){.hero__ph img{object-position:14% 50%;filter:brightness(.6)}}
+@media(max-width:1060px){.aa{padding:76px 0}.aa .wrap,.d3__g{grid-template-columns:1fr;gap:34px}.d3__g{padding:40px 24px}.d3__v img+img{right:0}.d3{padding:0 0 76px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-fl" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
+ <symbol id="i-bas" viewBox="0 0 256 256"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+ <symbol id="i-cd" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+ <symbol id="i-cg" viewBox="0 0 256 256"><path d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z"/></symbol>
+ <symbol id="i-cdr" viewBox="0 0 256 256"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></symbol>
+ <symbol id="i-tel" viewBox="0 0 256 256"><path d="M144.27,45.93a8,8,0,0,1,9.8-5.66,86.22,86.22,0,0,1,61.66,61.66,8,8,0,0,1-5.66,9.8A8.23,8.23,0,0,1,208,112a8,8,0,0,1-7.73-5.94,70.35,70.35,0,0,0-50.33-50.33A8,8,0,0,1,144.27,45.93Zm-2.33,41.8c13.790,3.680,22.650,12.540,26.330,26.330A8,8,0,0,0,176,120a8.23,8.23,0,0,0,2.07-.27,8,8,0,0,0,5.66-9.8c-5.12-19.16-18.5-32.54-37.66-37.66a8,8,0,1,0-4.13,15.46Zm81.94,95.35A56.26,56.26,0,0,1,168,232C88.6,232,24,167.4,24,88A56.26,56.26,0,0,1,72.92,32.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,109.39,104c-.18.27-.37.52-.57.77L88,129.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,223.88,183.08Zm-15.88-2s-.07,0-.11,0h0l-47-21.05-24.35,20.71a8.44,8.44,0,0,1-.74.56,16,16,0,0,1-15.75,1.14c-18.73-9.05-37.4-27.58-46.46-46.11a16,16,0,0,1,1-15.7,6.13,6.130,0,0,1,.57-.77L96,95.15l-21-47a.61.61,0,0,1,0-.12A40.2,40.2,0,0,0,40,88,128.14,128.14,0,0,0,168,216,40.21,40.21,0,0,0,208,181.07Z"/></symbol>
+ <symbol id="i-bouclier" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol>
+ <symbol id="i-feuille" viewBox="0 0 256 256"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.730,179c-13.19-27-13-54,.77-76.71,22.090-36.470,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></symbol>
+ <symbol id="i-ciseaux" viewBox="0 0 256 256"><path d="M157.73,113.13A8,8,0,0,1,159.82,102L227.48,55.7a8,8,0,0,1,9,13.21l-67.67,46.3a7.92,7.92,0,0,1-4.51,1.4A8,8,0,0,1,157.73,113.13Zm80.87,85.09a8,8,0,0,1-11.12,2.08L136,137.7,93.49,166.78a36,36,0,1,1-9-13.19L121.83,128,84.44,102.41a35.86,35.86,0,1,1,9-13.19l143,97.87A8,8,0,0,1,238.6,198.22ZM80,180a20,20,0,1,0-5.86,14.14A19.85,19.85,0,0,0,80,180ZM74.14,90.13a20,20,0,1,0-28.28,0A19.85,19.85,0,0,0,74.14,90.13Z"/></symbol>
+ <symbol id="i-tulipe" viewBox="0 0 256 256"><path d="M208,48a87.48,87.48,0,0,0-35.36,7.43c-15.1-25.37-39.92-38-41.06-38.59a8,8,0,0,0-7.16,0c-1.14.58-26,13.22-41.06,38.59A87.48,87.48,0,0,0,48,48a8,8,0,0,0-8,8V96a88.11,88.11,0,0,0,80,87.63v35.43L83.58,200.84a8,8,0,1,0-7.16,14.32l48,24a8,8,0,0,0,7.16,0l48-24a8,8,0,0,0-7.16-14.32L136,219.06V183.63A88.11,88.11,0,0,0,216,96V56A8,8,0,0,0,208,48ZM120,167.56A72.1,72.1,0,0,1,56,96V64.44A72.1,72.1,0,0,1,120,136Zm8-68.2A88.4,88.4,0,0,0,97.36,63.19c9.57-15.79,24-25.9,30.64-30,6.650,4.080,21.080,14.190,30.640,30A88.46,88.46,0,0,0,128,99.36ZM200,96a72.1,72.1,0,0,1-64,71.56V136a72.1,72.1,0,0,1,64-71.56Z"/></symbol>
+ <symbol id="i-pelle" viewBox="0 0 256 256"><path d="M245.66,58.34l-48-48a8,8,0,0,0-11.32,11.32L204.69,40l-71,71L99.31,76.68a16,16,0,0,0-22.62,0l-56,56A15.89,15.89,0,0,0,16,144v80a16,16,0,0,0,16,16h80a15.86,15.86,0,0,0,11.31-4.69l56-56a16,16,0,0,0,0-22.62L145,122.34l71-71,18.34,18.35a8,8,0,0,0,11.32-11.32ZM168,168l-56,56H32V144L88,88l34.34,34.34-40,40a8,8,0,0,0,11.32,11.32l40-40Z"/></symbol>
+ <symbol id="i-pot" viewBox="0 0 256 256"><path d="M200,144h-76.7l2.35-2.35h0l20.06-20.06a59.55,59.55,0,0,0,26.1,6.36,49.56,49.56,0,0,0,25.89-7.22c23.72-14.36,36.43-47.6,34-88.92a8,8,0,0,0-7.52-7.52c-41.32-2.42-74.56,10.28-88.92,34-9.36,15.45-9.6,34.11-.87,52L120,124.68l-12.21-12.21c6-13.25,5.57-27-1.39-38.48C95.53,56,70.61,46.41,39.73,48.22a8,8,0,0,0-7.51,7.51C30.4,86.6,40,111.52,58,122.4A38.22,38.22,0,0,0,78,128a45,45,0,0,0,18.52-4.19L108.68,136l-8,8H56a8,8,0,0,0,0,16h9.59l13.21,59.47A15.91,15.91,0,0,0,94.420,232h67.17a15.91,15.91,0,0,0,15.62-12.53L190.42,160H200a8,8,0,0,0,0-16ZM161.59,216H94.42L82,160H174Z"/></symbol>
+ <symbol id="i-sapin" viewBox="0 0 256 256"><path d="M230.32,187.09l-46-59.09H208a8,8,0,0,0,6.34-12.88l-80-104a8,8,0,0,0-12.68,0l-80,104A8,8,0,0,0,48,128H71.64l-46,59.09A8,8,0,0,0,32,200h88v40a8,8,0,0,0,16,0V200h88a8,8,0,0,0,6.32-12.910ZM48.36,184l46-59.09A8,8,0,0,0,88,112H64.25L128,29.12,191.75,112H168a8,8,0,0,0-6.31,12.91L207.64,184Z"/></symbol>
+ <symbol id="i-maison" viewBox="0 0 256 256"><path d="M240,208H224V136l2.34,2.34A8,8,0,0,0,237.66,127L139.31,28.68a16,16,0,0,0-22.62,0L18.34,127a8,8,0,0,0,11.32,11.31L32,136v72H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM48,120l80-80,80,80v88H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48Zm96,88H112V160h32Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
+ <symbol id="i-horloge" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+ <symbol id="i-ok" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol>
+ <symbol id="i-soleil" viewBox="0 0 256 256"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+ <symbol id="i-flocon" viewBox="0 0 256 256"><path d="M223.77,150.09a8,8,0,0,1-5.86,9.68l-24.64,6,6.46,24.11a8,8,0,0,1-5.66,9.8A8.25,8.25,0,0,1,192,200a8,8,0,0,1-7.72-5.93l-7.72-28.8L136,141.86v46.83l21.66,21.65a8,8,0,0,1-11.32,11.32L128,203.31l-18.34,18.35a8,8,0,0,1-11.32-11.32L120,188.69V141.86L79.45,165.27l-7.72,28.8A8,8,0,0,1,64,200a8.25,8.25,0,0,1-2.08-.27,8,8,0,0,1-5.66-9.8l6.46-24.11-24.64-6a8,8,0,0,1,3.82-15.54l29.45,7.23L112,128,71.36,104.54l-29.45,7.23A7.85,7.85,0,0,1,40,112a8,8,0,0,1-1.91-15.77l24.64-6L56.27,66.07a8,8,0,0,1,15.46-4.14l7.72,28.8L120,114.14V67.31L98.34,45.66a8,8,0,0,1,11.32-11.32L128,52.69l18.34-18.35a8,8,0,0,1,11.32,11.32L136,67.31v46.83l40.55-23.41,7.72-28.8a8,8,0,0,1,15.46,4.14l-6.46,24.11,24.64,6A8,8,0,0,1,216,112a7.85,7.85,0,0,1-1.91-.23l-29.45-7.23L144,128l40.64,23.46,29.45-7.23A8,8,0,0,1,223.77,150.09Z"/></symbol>
+ <symbol id="i-goutte" viewBox="0 0 256 256"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Z"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+ <symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+ <symbol id="i-etoile" viewBox="0 0 256 256"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></symbol>
+ <symbol id="i-wa-m" viewBox="0 0 256 256"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+ <symbol id="i-g-m" viewBox="0 0 256 256"><path d="M224,128a96,96,0,1,1-21.95-61.09,8,8,0,1,1-12.33,10.18A80,80,0,1,0,207.6,136H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128Z"/></symbol>
+ <symbol id="i-fb-m" viewBox="0 0 256 256"><path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></symbol>
+ <symbol id="i-ig-m" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></symbol>
+ <symbol id="l-wa" viewBox="0 0 48 48"><path fill="#25D366" d="M24 3.5A20.5 20.5 0 006.4 34.4L3.5 44.5l10.4-2.8A20.5 20.5 0 1024 3.5z"/><path fill="#fff" d="M17.2 13.5c-.8 0-1.8.7-2.2 1.7-.6 1.4-.2 3.5 1.5 6.1 1.8 2.8 4.7 5.6 7.7 6.7 2.1.7 3.7.2 4.7-.9.5-.6.8-1.5.6-2.1l-3.2-1.7-1.6 1.4c-1.7-.7-3.4-2.1-4.6-4l1.3-1.7-1.7-3.4c-.3-.7-.9-1.1-1.3-1.1z"/></symbol>
+ <symbol id="l-g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.2 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 019.5 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 000 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></symbol>
+ <symbol id="l-gm" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="4" fill="#fff"/><path fill="#4285F4" d="M3 13v22a4 4 0 004 4h5V19.5L3 13z"/><path fill="#34A853" d="M45 13v22a4 4 0 01-4 4h-5V19.5L45 13z"/><path fill="#FBBC05" d="M36 9v10.5L24 28.5 12 19.5V9z"/><path fill="#EA4335" d="M3 13l9 6.5V9H7a4 4 0 00-4 4zm42 0l-9 6.5V9h5a4 4 0 014 4zM12 19.5L24 28.5l12-9V9L24 18 12 9z"/></symbol>
+ <symbol id="l-fb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#1877F2"/><path fill="#fff" d="M26.5 44V28.8h5l.8-6h-5.8v-3.7c0-1.7.5-2.9 2.9-2.9h3.1v-5.4c-.5-.1-2.4-.2-4.5-.2-4.4 0-7.4 2.7-7.4 7.6v4.6h-5v6h5V44z"/></symbol>
+</svg>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="hero" id="accueil">
+ <div class="hero__ph"><img src="img/hero.jpg" alt="Jardin avec palmier, pelouse et pas japonais en dalles claires, réalisé par Aux Jardins d'Elina" width="1600" height="721" fetchpriority="high"></div>
+ <nav class="nav" id="nav" aria-label="Navigation principale">
+  <a class="logo" href="#accueil" aria-label="Aux Jardins d'Elina, accueil"><b><svg class="ic"><use href="#i-feuille"/></svg></b><span>Aux Jardins<small>d'Elina</small></span></a>
+  <ul id="menu">
+   <li><a href="#accueil" aria-current="page">Accueil</a></li>
+   <li><a href="#apropos">À propos</a></li>
+   <li><a href="#services">Services <svg class="ic" aria-hidden="true"><use href="#i-cd"/></svg></a></li>
+   <li><a href="#realisations">Réalisations</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav__tel" href="tel:+33620376510"><i><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg></i><span>Appelez Guillaume<b>06 20 37 65 10</b></span></a>
+  <a class="nav__cta" href="#contact"><span>Demander un devis</span><i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+ </nav>
+
+ <div class="hero__c">
+  <div class="note hi" style="--i:0">
+   <div class="note__l" aria-hidden="true"><span><svg><use href="#l-g"/></svg></span><span><svg><use href="#l-fb"/></svg></span></div>
+   <p><span class="st" aria-label="Note de 5 sur 5"><svg class="ic"><use href="#i-etoile"/></svg><svg class="ic"><use href="#i-etoile"/></svg><svg class="ic"><use href="#i-etoile"/></svg><svg class="ic"><use href="#i-etoile"/></svg><svg class="ic"><use href="#i-etoile"/></svg></span><small><a href="https://www.google.com/maps/place/?q=place_id:ChIJt_Xp_7qStRIRLvkow2CJh8E" target="_blank" rel="noopener" style="color:inherit">5/5 sur Google, 35 avis</a></small></p>
+  </div>
+  <ul class="tags hi" style="--i:1"><li>Sorgues (84)</li><li>Création</li><li>Entretien</li><li>Élagage</li></ul>
+  <h1 class="hi" style="--i:2">Paysagiste,<br>des jardins <em>créés</em><br><em>et entretenus</em></h1>
+  <p class="hero__p hi" style="--i:3">Création, entretien et élagage pour les particuliers et les professionnels, à Sorgues et jusqu'à 100 km autour. Devis gratuit, réponse sous 24&nbsp;h.</p>
+  <div class="hero__b hi" style="--i:4">
+   <a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
+   <a class="lk" href="tel:+33620376510">Appeler Guillaume <svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></a>
+  </div>
+ </div>
+
+ <ul class="garant hi" style="--i:4">
+  <li><svg class="ic" aria-hidden="true"><use href="#i-bouclier"/></svg>Devis gratuit, réponse sous 24&nbsp;h</li>
+  <li>Interventions d'urgence possibles</li>
+  <li>Particuliers et professionnels</li>
+ </ul>
+ <div class="verre hi" style="--i:5">
+  <div class="verre__t"><b>20 ans</b><span>de jardins à Sorgues, depuis 2006</span>
+   <div class="canaux" aria-label="Joignable sur WhatsApp, par e-mail et sur Google Maps"><span><svg><use href="#l-wa"/></svg></span><span><svg><use href="#l-gm"/></svg></span><span><svg><use href="#l-g"/></svg></span></div>
+  </div>
+  <a class="verre__ph" href="#realisations" aria-label="Voir ses réalisations"><img src="img/apres-piscine.jpg" alt="" width="480" height="359"><i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
+ </div>
+</header>
+
+<main id="contenu">
+ <section class="band" aria-labelledby="canaux-t">
+  <h2 id="canaux-t" class="sr">Où nous trouver et nous écrire</h2>
+  <ul>
+   <li class="rv" style="--i:0"><a href="https://www.google.com/maps/place/?q=place_id:ChIJt_Xp_7qStRIRLvkow2CJh8E" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-g-m"/></svg><span>Google<small>5/5, 35 avis</small></span></a></li>
+   <li class="rv" style="--i:1"><a href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20je%20souhaite%20un%20devis%20pour%20mon%20jardin." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa-m"/></svg><span>WhatsApp<small>Photos du jardin</small></span></a></li>
+   <li class="rv" style="--i:2"><a href="https://www.facebook.com/auxjardinsdelina.delina" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-fb-m"/></svg><span>Facebook<small>Chantiers récents</small></span></a></li>
+   <li class="rv" style="--i:3"><a href="tel:+33620376510"><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg><span>Téléphone<small>Lun. au sam., 8 h à 20 h</small></span></a></li>
+   <li class="rv" style="--i:4"><a href="mailto:g.dondero@auxjardinsdelina.fr"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>E-mail<small>Devis gratuit</small></span></a></li>
+  </ul>
+ </section>
+
+ <section class="apropos" id="apropos" aria-labelledby="apropos-t">
+  <div class="wrap">
+   <div class="apropos__g rv">
+    <p class="k" id="apropos-t">À propos d'Aux Jardins d'Elina</p>
+    <div class="apropos__ph"><img src="img/camion.jpg" alt="Le fourgon floqué Aux Jardins d'Elina" width="1000" height="563" loading="lazy"></div>
+    <div class="reseaux"><a href="https://www.facebook.com/auxjardinsdelina.delina" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-fb-m"/></svg></a><a href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20je%20souhaite%20un%20devis%20pour%20mon%20jardin." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa-m"/></svg></a></div>
+   </div>
+   <div class="apropos__t rv" style="--i:1">
+    <p>Guillaume Dondero a créé Aux Jardins d'Elina à Sorgues en 2006. Il dessine, réalise et entretient des jardins pour les particuliers comme pour les professionnels&nbsp;: pelouses, massifs, arrosage, terrasses, clôtures et élagage. Chaque prestation est faite sur mesure, et un projet d'aménagement peut être étudié en 3D avant les travaux.</p>
+    <div class="hero__b">
+     <a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
+     <a class="lk" href="tel:+33620376510">Appeler Guillaume <svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></a>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="services" id="services" aria-labelledby="services-t">
+  <div class="wrap sv-hd">
+   <div class="rv"><p class="k">Nos services</p><h2 class="h2" id="services-t">Créer, entretenir, <em>élaguer</em></h2></div>
+   <div class="sv-dr rv" style="--i:1"><p>Un seul interlocuteur, Guillaume, de la première étude au suivi du jardin.</p>
+    <div class="fl"><button type="button" id="prec" aria-label="Service précédent" aria-controls="piste"><svg class="ic" aria-hidden="true"><use href="#i-cg"/></svg></button><button type="button" id="suiv" aria-label="Service suivant" aria-controls="piste"><svg class="ic" aria-hidden="true"><use href="#i-cdr"/></svg></button></div>
+   </div>
+  </div>
+  <ul class="piste" id="piste" tabindex="0" aria-label="Services, faire défiler horizontalement">
+   <li class="sc"><img src="img/piscine-pelouse.jpg" alt="Pelouse et massifs autour d'une piscine" loading="lazy" width="1594" height="897"><span class="sc__cat">Création</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-maison"/></svg></span>
+    <div class="sc__b"><h3>Création de jardin</h3><p>Micro-terrassement, plantations et massifs&nbsp;: du terrain nu au jardin terminé.</p><a href="#contact" data-svc="Création de jardin">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+   <li class="sc"><img src="img/pose-gazon.jpg" alt="Pose de gazon en plaques au bord d'une piscine" loading="lazy" width="1000" height="563"><span class="sc__cat">Création</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-feuille"/></svg></span>
+    <div class="sc__b"><h3>Gazon en plaques ou synthétique</h3><p>Une pelouse naturelle posée en plaques, ou un gazon synthétique sans tonte ni arrosage.</p><a href="#contact" data-svc="Gazon en plaques ou synthétique">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+   <li class="sc"><img src="img/pelouse-muret.jpg" alt="Pelouse en courbe le long d'un muret, arrosée automatiquement" loading="lazy" width="1000" height="563"><span class="sc__cat">Création</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-goutte"/></svg></span>
+    <div class="sc__b"><h3>Arrosage automatique</h3><p>Un arrosage intégré au jardin, pensé pour les étés du Vaucluse.</p><a href="#contact" data-svc="Arrosage automatique">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+   <li class="sc"><img src="img/pas-japonais.jpg" alt="Allée en gravier avec pas japonais" loading="lazy" width="1000" height="750"><span class="sc__cat">Aménagement</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-pelle"/></svg></span>
+    <div class="sc__b"><h3>Dallage, terrasses et clôtures</h3><p>Dallage, maçonnerie paysagère, terrasses en bois ou en composite, clôtures.</p><a href="#contact" data-svc="Dallage, terrasses et clôtures">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+   <li class="sc"><img src="img/topiaires.jpg" alt="Buis taillés en boule dans le parc d'une bastide" loading="lazy" width="800" height="598"><span class="sc__cat">Entretien</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-ciseaux"/></svg></span>
+    <div class="sc__b"><h3>Entretien et débroussaillage</h3><p>Contrat annuel ou passage ponctuel, végétaux évacués par broyage.</p><a href="#contact" data-svc="Entretien et débroussaillage">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+   <li class="sc"><img src="img/elagage-pin.jpg" alt="Pin élagué sur fond de ciel bleu" loading="lazy" width="450" height="1000"><span class="sc__cat">Élagage</span><span class="sc__ic" aria-hidden="true"><svg class="ic"><use href="#i-sapin"/></svg></span>
+    <div class="sc__b"><h3>Élagage et palmiers</h3><p>Élagage avec du matériel professionnel, traitement préventif et curatif des palmiers.</p><a href="#contact" data-svc="Élagage et palmiers">Me renseigner<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div></li>
+  </ul>
+ </section>
+
+ <section class="eil" id="methode" aria-labelledby="eil-titre">
+  <div class="wrap">
+   <header class="eil-hd rv">
+    <div><p class="k">Comment ça se passe</p><h2 class="h2" id="eil-titre">Simple, <em>et sans surprise</em></h2></div>
+    <div class="eil-dr"><p>Quatre étapes, pour une création de jardin comme pour un entretien régulier.</p><a href="#contact" aria-label="Aller au formulaire de devis"><svg class="ic" aria-hidden="true"><use href="#i-bas"/></svg></a></div>
+   </header>
+   <ol class="eil-g">
+    <li class="eil-c eil-c--1 rv" style="--i:1">
+     <p class="eil-n">Étape 01</p><h3>Vous appelez, il vient voir</h3><p>Réponse sous 24&nbsp;h. Guillaume regarde le terrain, l'exposition et l'arrosage, et écoute ce que vous attendez du jardin.</p>
+     <div class="eil-ph"><img src="img/plantation.jpg" alt="Massif en cours de plantation au bord d'une pelouse" loading="lazy" width="800" height="598"></div>
+    </li>
+    <li class="eil-c eil-c--2 rv" style="--i:2">
+     <p class="eil-n">Étape 02</p><h3>Étude 3D si besoin</h3><p>Pour un aménagement, vous voyez le jardin en 3D avant les travaux.</p>
+     <div class="eil-ph"><img src="img/plan-3d.jpg" alt="Vue 3D d'un projet de jardin avec piscine et pergola" loading="lazy" width="1000" height="504"></div>
+    </li>
+    <li class="eil-c eil-c--3 rv" style="--i:3">
+     <p class="eil-n">Étape 03</p><h3>Devis gratuit, puis les travaux</h3><p>Un devis clair, adapté à votre terrain, puis le chantier avec le matériel adapté.</p>
+     <div class="eil-ph"><img src="img/terrassement.jpg" alt="Mini-pelle sur un chantier de jardin" loading="lazy" width="1600" height="721"></div>
+    </li>
+    <li class="eil-c eil-c--4 rv" style="--i:4">
+     <img src="img/apres-piscine.jpg" alt="" loading="lazy" width="800" height="598">
+     <div><p class="eil-n">Étape 04</p><span class="eil-eng">Contrat annuel</span><h3>Et l'entretien, si vous le souhaitez</h3><p>Un contrat annuel pour garder le jardin net, avec le même interlocuteur.</p></div>
+     <div class="eil-cl" aria-hidden="true"><b>Fin de chantier</b><small>Vérifiée ensemble avant le départ</small><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Terrain nettoyé</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Végétaux évacués</li><li><i></i>Vos remarques notées</li></ul><span class="eil-sc"><svg class="ic"><use href="#i-bouclier"/></svg></span></div>
+    </li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="real" id="realisations" aria-labelledby="real-t">
+  <div class="wrap">
+   <div class="real__hd rv"><div><p class="k">Réalisations</p><h2 class="h2" id="real-t">Des jardins <em>du Vaucluse</em></h2></div><p>Pelouses, abords de piscine, allées, gazon synthétique et espaces professionnels&nbsp;: quelques chantiers récents.</p></div>
+   <div class="bento">
+    <figure class="rv"><img src="img/piscine-pelouse.jpg" alt="Pelouse autour d'une piscine, massifs fleuris et abri de jardin" loading="lazy" width="1594" height="897"><figcaption>Abords de piscine</figcaption></figure>
+    <figure class="rv" style="--i:1"><img src="img/mur-pierre.jpg" alt="Mur en pierres sèches surmonté de lavandes" loading="lazy" width="800" height="450"><figcaption>Maçonnerie paysagère</figcaption></figure>
+    <figure class="rv" style="--i:2"><img src="img/apres-synthetique.jpg" alt="Gazon synthétique bordé d'un dallage en pierre" loading="lazy" width="800" height="450"><figcaption>Gazon synthétique</figcaption></figure>
+    <figure class="rv" style="--i:3"><img src="img/clinique-fontvert.jpg" alt="Rond-point de la Clinique Fontvert aménagé : paillage, palmiers et galets blancs" loading="lazy" width="1000" height="563"><figcaption>Clinique Fontvert, Sorgues (2016)</figcaption></figure>
+   </div>
+   <p class="real__n">Photos de chantiers Aux Jardins d'Elina.</p>
+  </div>
+ </section>
+
+
+ <section class="aa" id="avant-apres" aria-labelledby="aa-t">
+  <div class="wrap">
+   <div class="aa__t rv"><p class="k">Avant, après</p><h2 class="h2" id="aa-t">La même vue, <em>avant et après</em></h2>
+    <p>Faites glisser la poignée pour comparer. Deux chantiers, photographiés au même endroit.</p>
+    <div class="aa__ch" role="group" aria-label="Choisir un chantier">
+     <button type="button" aria-pressed="true" data-av="img/avant-piscine.jpg" data-ap="img/apres-piscine.jpg" data-r="800/598">Abords de piscine</button>
+     <button type="button" aria-pressed="false" data-av="img/avant-synthetique.jpg" data-ap="img/apres-synthetique.jpg" data-r="800/450">Gazon synthétique</button>
+    </div>
+   </div>
+   <div class="cmp rv" style="--i:1" id="cmp">
+    <img src="img/avant-piscine.jpg" width="800" height="598" alt="Avant : terrain en terre nue autour de la piscine" loading="lazy">
+    <img class="cmp__ap" src="img/apres-piscine.jpg" width="800" height="598" alt="Après : pelouse posée autour de la piscine" loading="lazy">
+    <span class="cmp__l" aria-hidden="true"><i><svg class="ic"><use href="#i-cg"/></svg><svg class="ic"><use href="#i-cdr"/></svg></i></span>
+    <span class="cmp__e cmp__e--g">Avant</span><span class="cmp__e cmp__e--d">Après</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après">
+   </div>
+  </div>
+ </section>
+
+ <section class="saisons" id="saisons" aria-labelledby="sa-t">
+  <div class="wrap">
+   <div class="rv"><p class="k">Au fil de l'année</p><h2 class="h2" id="sa-t">Que faire au jardin, <em>saison par saison</em></h2></div>
+   <div class="sa">
+    <div class="rv">
+     <div class="sa__tabs" role="tablist" aria-label="Saisons">
+      <button type="button" role="tab" id="t-pr" aria-controls="p-pr" aria-selected="true"><svg class="ic" aria-hidden="true"><use href="#i-tulipe"/></svg>Printemps</button>
+      <button type="button" role="tab" id="t-et" aria-controls="p-et" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-soleil"/></svg>Été</button>
+      <button type="button" role="tab" id="t-au" aria-controls="p-au" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-feuille"/></svg>Automne</button>
+      <button type="button" role="tab" id="t-hi" aria-controls="p-hi" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-flocon"/></svg>Hiver</button>
+     </div>
+     <div class="sa__p on" role="tabpanel" id="p-pr" aria-labelledby="t-pr"><h3>Le bon moment pour créer</h3><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Pose de gazon en plaques et plantations</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Mise en route de l'arrosage automatique</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Paillage des massifs avant les chaleurs</li></ul><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+     <div class="sa__p" role="tabpanel" id="p-et" aria-labelledby="t-et" hidden><h3>Tenir face à la chaleur</h3><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Arrosage réglé tôt le matin</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Débroussaillage des terrains</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Surveillance et traitement des palmiers</li></ul><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+     <div class="sa__p" role="tabpanel" id="p-au" aria-labelledby="t-au" hidden><h3>Préparer la saison suivante</h3><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Ramassage des feuilles et nettoyage des massifs</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Plantation des arbres et arbustes</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Végétaux évacués par broyage</li></ul><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+     <div class="sa__p" role="tabpanel" id="p-hi" aria-labelledby="t-hi" hidden><h3>Le temps des gros travaux</h3><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Élagage des pins, cyprès et arbres d'ornement</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Terrasses, dallages et clôtures</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Étude 3D du jardin pour le printemps</li></ul><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+    </div>
+    <div class="sa__ph rv" style="--i:1" aria-hidden="true">
+     <img class="on" data-s="p-pr" src="img/pose-gazon.jpg" alt="" loading="lazy">
+     <img data-s="p-et" src="img/debroussaillage.jpg" alt="" loading="lazy">
+     <img data-s="p-au" src="img/topiaires.jpg" alt="" loading="lazy">
+     <img data-s="p-hi" src="img/cypres.jpg" alt="" loading="lazy">
+     <p>En contrat annuel, le rythme des passages est fixé avec vous selon le terrain.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="d3" aria-labelledby="d3-t">
+  <div class="wrap d3__g">
+   <div class="rv"><p class="k">Conception 3D</p><h2 class="h2" id="d3-t">Voir son jardin <em>avant les travaux</em></h2>
+    <p>Pour un aménagement complet, Guillaume étudie votre projet avec des outils de modélisation 3D&nbsp;: plan du terrain, puis vues du jardin terminé. Vous validez les volumes, les plantations et les circulations avant le premier coup de pelle.</p>
+    <a class="bl" href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20j%27aimerais%20une%20%C3%A9tude%203D%20pour%20mon%20jardin." target="_blank" rel="noopener">Parler de mon projet<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+   <div class="d3__v rv" style="--i:1"><img src="img/plan-3d.jpg" alt="Vue 3D d'un projet : piscine, pergola en bois et plage" loading="lazy" width="1000" height="504"><img src="img/vue-3d.jpg" alt="Vue 3D d'une entrée de propriété bordée de cyprès" loading="lazy" width="1000" height="521"></div>
+  </div>
+ </section>
+
+ <section class="faq" id="faq" aria-labelledby="faq-t">
+  <div class="wrap">
+   <div class="rv">
+    <p class="k">Questions fréquentes</p>
+    <h2 class="h2" id="faq-t">Avant de <em>l'appeler</em></h2>
+    <div class="faq__aide"><p>Une question sur votre jardin&nbsp;?</p><small>Envoyez deux ou trois photos sur WhatsApp à Guillaume, il vous répond sous 24&nbsp;h.</small><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+   </div>
+   <div class="rv" style="--i:1">
+    <details class="qa"><summary>Le devis est-il payant&nbsp;?<i aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></i></summary><div class="qa__r"><div><p>Non, le devis est gratuit. Appelez ou écrivez, la réponse arrive sous 24&nbsp;h.</p></div></div></details>
+    <details class="qa"><summary>Dans quelles communes intervenez-vous&nbsp;?<i aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></i></summary><div class="qa__r"><div><p>À Sorgues et dans un rayon d'environ 100&nbsp;km&nbsp;: Avignon, Le Pontet, Entraigues-sur-la-Sorgue, Bédarrides, Carpentras, Orange et alentours.</p></div></div></details>
+    <details class="qa"><summary>Travaillez-vous pour les professionnels&nbsp;?<i aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></i></summary><div class="qa__r"><div><p>Oui&nbsp;: entreprises, résidences et établissements, en création comme en contrat d'entretien. Les abords de la Clinique Fontvert à Sorgues en font partie.</p></div></div></details>
+    <details class="qa"><summary>Pouvez-vous intervenir en urgence&nbsp;?<i aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></i></summary><div class="qa__r"><div><p>Oui, des interventions d'urgence sont possibles, notamment pour un arbre fragilisé après un coup de vent. Appelez directement le 06 20 37 65 10.</p></div></div></details>
+    <details class="qa"><summary>Que devient la coupe des végétaux&nbsp;?<i aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></i></summary><div class="qa__r"><div><p>Les végétaux sont évacués par broyage. Terre, végétaux et agrégats peuvent aussi être fournis et livrés.</p></div></div></details>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact" aria-labelledby="contact-t">
+  <img src="img/hero.jpg" alt="" loading="lazy">
+  <div class="wrap">
+   <div class="rv">
+    <p class="k">Contact</p>
+    <h2 id="contact-t">Parlons de <em>votre jardin</em></h2>
+    <p class="contact__p">Décrivez votre terrain et ce que vous souhaitez. Le formulaire prépare un message WhatsApp pour Guillaume, vous n'avez plus qu'à l'envoyer.</p>
+    <ul class="coord">
+     <li><a href="tel:+33620376510"><i><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg></i>06 20 37 65 10</a></li>
+     <li><a href="mailto:g.dondero@auxjardinsdelina.fr"><i><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></i>g.dondero@auxjardinsdelina.fr</a></li>
+     <li><span><i><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></i>1518 chemin des Daulands, 84700 Sorgues</span></li>
+     <li><span><i><svg class="ic" aria-hidden="true"><use href="#i-horloge"/></svg></i>Du lundi au samedi, de 8 h à 20 h</span></li>
+    </ul>
+   </div>
+   <form class="form rv" id="form" style="--i:1" novalidate>
+    <h3>Votre demande de devis</h3>
+    <div class="row">
+     <label>Nom<input name="nom" autocomplete="name" required></label>
+     <label>Téléphone<input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+    </div>
+    <div class="row">
+     <label>Commune<input name="commune" autocomplete="address-level2" required></label>
+     <label>Service<select name="service" id="service"><option>Création de jardin</option><option>Gazon en plaques ou synthétique</option><option>Arrosage automatique</option><option>Dallage, terrasses et clôtures</option><option>Entretien et débroussaillage</option><option>Élagage et palmiers</option><option>Étude 3D</option><option>Autre demande</option></select></label>
+    </div>
+    <label>Votre jardin en quelques mots<textarea name="msg" placeholder="Surface, accès, ce que vous aimeriez changer..."></textarea></label>
+    <p class="err" id="err" role="alert"></p>
+    <button class="bl" type="submit">Préparer le message WhatsApp<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></button>
+    <p class="aide">Rien n'est envoyé sans votre accord&nbsp;: WhatsApp s'ouvre avec le message rédigé.</p>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer class="pied">
+ <div class="wrap">
+  <div><a class="logo" href="#accueil" aria-label="Aux Jardins d'Elina, retour en haut"><b><svg class="ic"><use href="#i-feuille"/></svg></b><span>Aux Jardins<small>d'Elina</small></span></a><p class="d">Guillaume Dondero, artisan paysagiste à Sorgues depuis 2006&nbsp;: création, entretien, élagage et études 3D, pour particuliers et professionnels.</p></div>
+  <div><h3>Services</h3><ul><li><a href="#services">Création de jardin</a></li><li><a href="#services">Gazon et arrosage</a></li><li><a href="#services">Entretien</a></li><li><a href="#services">Élagage</a></li></ul><a class="bl" href="#contact">Demander un devis<i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a></div>
+  <div><h3>Le site</h3><ul><li><a href="#apropos">À propos</a></li><li><a href="#avant-apres">Avant, après</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#faq">Questions</a></li></ul></div>
+  <div><h3>Contact</h3><ul><li><a href="tel:+33620376510">06 20 37 65 10</a></li><li><a href="mailto:g.dondero@auxjardinsdelina.fr">g.dondero@auxjardinsdelina.fr</a></li><li><span>1518 chemin des Daulands<br>84700 Sorgues</span></li></ul></div>
+ </div>
+ <div class="pied__bas"><span>© Aux Jardins d'Elina, Sorgues. Site de démonstration, photos Aux Jardins d'Elina.</span><span>Mentions légales à compléter</span></div>
+</footer>
+<a class="flot" href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20je%20souhaite%20un%20devis%20pour%20mon%20jardin." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-wa"/></svg>Devis WhatsApp</a>
+
+<script>
+document.documentElement.classList.add("js");
+(function(){
+ var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ /* révélations au défilement */
+ var rv=document.querySelectorAll(".rv");
+ if(RM||!("IntersectionObserver" in window)){rv.forEach(function(x){x.classList.add("in")})}
+ else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -40px 0px"});rv.forEach(function(x){io.observe(x)})}
+ /* nav qui se détache au défilement */
+ var nav=document.getElementById("nav"),hero=document.querySelector(".hero");
+ if("IntersectionObserver" in window){var s=document.createElement("div");s.style.cssText="position:absolute;top:260px;height:1px;width:1px";document.body.prepend(s);
+  new IntersectionObserver(function(e){var f=!e[0].isIntersecting;if(f&&!nav.classList.contains("fixe")){nav.classList.add("fixe","cache");requestAnimationFrame(function(){requestAnimationFrame(function(){nav.classList.remove("cache")})})}else if(!f){nav.classList.remove("fixe","cache")}}).observe(s)}
+ /* menu mobile */
+ var bg=nav.querySelector(".burger");
+ bg.addEventListener("click",function(){var o=nav.classList.toggle("ouvert");bg.setAttribute("aria-expanded",o);bg.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu");bg.querySelector("use").setAttribute("href",o?"#i-x":"#i-menu")});
+ nav.querySelectorAll("ul a").forEach(function(a){a.addEventListener("click",function(){if(nav.classList.contains("ouvert"))bg.click()})});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("ouvert")){bg.click();bg.focus()}});
+ /* carrousel */
+ var p=document.getElementById("piste"),pr=document.getElementById("prec"),su=document.getElementById("suiv");
+ function pas(){var c=p.querySelector(".sc");return c.offsetWidth+parseFloat(getComputedStyle(p).columnGap||25)}
+ function etat(){pr.disabled=p.scrollLeft<4;su.disabled=p.scrollLeft>p.scrollWidth-p.clientWidth-4}
+ pr.addEventListener("click",function(){p.scrollBy({left:-pas(),behavior:RM?"auto":"smooth"})});
+ su.addEventListener("click",function(){p.scrollBy({left:pas(),behavior:RM?"auto":"smooth"})});
+ p.addEventListener("scroll",etat,{passive:true});
+ if(innerWidth>1060){p.style.scrollBehavior="auto";p.scrollLeft=pas();}etat();
+ /* service présélectionné */
+ document.querySelectorAll("[data-svc]").forEach(function(a){a.addEventListener("click",function(){document.getElementById("service").value=a.dataset.svc})});
+ /* onglets saisons */
+ var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+ function choisir(t,focus){tabs.forEach(function(x){var on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;var pn=document.getElementById(x.getAttribute("aria-controls"));pn.hidden=!on;pn.classList.toggle("on",on)});
+  document.querySelectorAll(".sa__ph img").forEach(function(i){i.classList.toggle("on",i.dataset.s===t.getAttribute("aria-controls"))});if(focus)t.focus()}
+ tabs.forEach(function(t,i){t.addEventListener("click",function(){choisir(t)});t.addEventListener("keydown",function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();choisir(tabs[(i+d+tabs.length)%tabs.length],true)}})});
+
+ /* avant / après */
+ var cm=document.getElementById("cmp"),rg=cm.querySelector("input");
+ rg.addEventListener("input",function(){cm.style.setProperty("--p",rg.value+"%")});
+ document.querySelectorAll(".aa__ch button").forEach(function(b){b.addEventListener("click",function(){
+  document.querySelectorAll(".aa__ch button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  var im=cm.querySelectorAll("img");im[0].src=b.dataset.av;im[1].src=b.dataset.ap;cm.style.aspectRatio=b.dataset.r;rg.value=50;cm.style.setProperty("--p","50%")})});
+ /* formulaire vers WhatsApp */
+ document.getElementById("form").addEventListener("submit",function(e){e.preventDefault();var f=e.target,er=document.getElementById("err");
+  if(!f.nom.value.trim()||!f.commune.value.trim()){er.textContent="Indiquez votre nom et votre commune pour préparer le message.";(f.nom.value.trim()?f.commune:f.nom).focus();return}
+  er.textContent="";var t="Bonjour Guillaume, je m'appelle "+f.nom.value.trim()+" ("+f.commune.value.trim()+").\nService : "+f.service.value+(f.tel.value?"\nTéléphone : "+f.tel.value:"")+(f.msg.value?"\n"+f.msg.value:"");
+  window.open("https://wa.me/33620376510?text="+encodeURIComponent(t),"_blank","noopener")});
+})();
+</script>
+</body>
+</html>
