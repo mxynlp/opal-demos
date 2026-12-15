@@ -371,7 +371,9 @@ h1,h2,h3,p{margin:0}
 .d3__v{position:relative;padding-bottom:22%}
 .d3__v img{border-radius:20px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .d3__v img+img{position:absolute;right:-18px;bottom:0;width:58%;border:5px solid var(--vert)}
+.d3__v img{height:auto;object-fit:contain}
 @media(max-width:700px){.hero__ph img{object-position:14% 50%;filter:brightness(.6)}}
+@media(max-width:700px){.d3__v{padding-bottom:0;display:grid;gap:12px}.d3__v img+img{position:static;width:100%;border:0}.band ul{display:grid;grid-template-columns:1fr 1fr;justify-items:start;gap:18px 12px;padding:0 20px}}
 @media(max-width:1060px){.aa{padding:76px 0}.aa .wrap,.d3__g{grid-template-columns:1fr;gap:34px}.d3__g{padding:40px 24px}.d3__v img+img{right:0}.d3{padding:0 0 76px}}
 </style>
 </head>
@@ -449,10 +451,10 @@ h1,h2,h3,p{margin:0}
   <li>Particuliers et professionnels</li>
  </ul>
  <div class="verre hi" style="--i:5">
-  <div class="verre__t"><b>20 ans</b><span>de jardins à Sorgues, depuis 2006</span>
+  <div class="verre__t"><b>20 ans</b><span>de métier, à Sorgues depuis 2006</span>
    <div class="canaux" aria-label="Joignable sur WhatsApp, par e-mail et sur Google Maps"><span><svg><use href="#l-wa"/></svg></span><span><svg><use href="#l-gm"/></svg></span><span><svg><use href="#l-g"/></svg></span></div>
   </div>
-  <a class="verre__ph" href="#realisations" aria-label="Voir ses réalisations"><img src="img/apres-piscine.jpg" alt="" width="480" height="359"><i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
+  <a class="verre__ph" href="#realisations" aria-label="Voir ses réalisations"><img src="img/apres-olivier.jpg" alt="" width="480" height="359"><i><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg></i></a>
  </div>
 </header>
 
@@ -528,7 +530,7 @@ h1,h2,h3,p{margin:0}
      <div class="eil-ph"><img src="img/terrassement.jpg" alt="Mini-pelle sur un chantier de jardin" loading="lazy" width="1600" height="721"></div>
     </li>
     <li class="eil-c eil-c--4 rv" style="--i:4">
-     <img src="img/apres-piscine.jpg" alt="" loading="lazy" width="800" height="598">
+     <img src="img/apres-oliviers.jpg" alt="" loading="lazy" width="800" height="598">
      <div><p class="eil-n">Étape 04</p><span class="eil-eng">Contrat annuel</span><h3>Et l'entretien, si vous le souhaitez</h3><p>Un contrat annuel pour garder le jardin net, avec le même interlocuteur.</p></div>
      <div class="eil-cl" aria-hidden="true"><b>Fin de chantier</b><small>Vérifiée ensemble avant le départ</small><ul><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Terrain nettoyé</li><li><i><svg class="ic"><use href="#i-ok"/></svg></i>Végétaux évacués</li><li><i></i>Vos remarques notées</li></ul><span class="eil-sc"><svg class="ic"><use href="#i-bouclier"/></svg></span></div>
     </li>
@@ -553,15 +555,17 @@ h1,h2,h3,p{margin:0}
  <section class="aa" id="avant-apres" aria-labelledby="aa-t">
   <div class="wrap">
    <div class="aa__t rv"><p class="k">Avant, après</p><h2 class="h2" id="aa-t">La même vue, <em>avant et après</em></h2>
-    <p>Faites glisser la poignée pour comparer. Deux chantiers, photographiés au même endroit.</p>
+    <p>Faites glisser la poignée pour comparer. Chaque paire est prise au même endroit&nbsp;: pendant les travaux, puis une fois terminé.</p>
     <div class="aa__ch" role="group" aria-label="Choisir un chantier">
-     <button type="button" aria-pressed="true" data-av="img/avant-piscine.jpg" data-ap="img/apres-piscine.jpg" data-r="800/598">Abords de piscine</button>
+     <button type="button" aria-pressed="true" data-av="img/avant-olivier.jpg" data-ap="img/apres-olivier.jpg" data-r="800/598">Pelouse et olivier</button>
+     <button type="button" aria-pressed="false" data-av="img/avant-abri.jpg" data-ap="img/apres-abri.jpg" data-r="800/598">Abords de piscine</button>
+     <button type="button" aria-pressed="false" data-av="img/avant-oliviers.jpg" data-ap="img/apres-oliviers.jpg" data-r="800/598">Allée d'oliviers</button>
      <button type="button" aria-pressed="false" data-av="img/avant-synthetique.jpg" data-ap="img/apres-synthetique.jpg" data-r="800/450">Gazon synthétique</button>
     </div>
    </div>
    <div class="cmp rv" style="--i:1" id="cmp">
-    <img src="img/avant-piscine.jpg" width="800" height="598" alt="Avant : terrain en terre nue autour de la piscine" loading="lazy">
-    <img class="cmp__ap" src="img/apres-piscine.jpg" width="800" height="598" alt="Après : pelouse posée autour de la piscine" loading="lazy">
+    <img src="img/avant-olivier.jpg" width="800" height="598" alt="Avant : terre nue autour de l'olivier et de la piscine" loading="lazy">
+    <img class="cmp__ap" src="img/apres-olivier.jpg" width="800" height="598" alt="Après : pelouse posée autour de l'olivier" loading="lazy">
     <span class="cmp__l" aria-hidden="true"><i><svg class="ic"><use href="#i-cg"/></svg><svg class="ic"><use href="#i-cdr"/></svg></i></span>
     <span class="cmp__e cmp__e--g">Avant</span><span class="cmp__e cmp__e--d">Après</span>
     <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après">
