@@ -394,3 +394,45 @@ figure.bandeau figcaption a{color:#f0e6d6}
 .liste-guichet.tuiles li:nth-child(4n+1){border-left:3px solid var(--or)}
 .liste-guichet.tuiles li:nth-child(4n+3){border-left:3px solid var(--vigne)}
 figure.bandeau img{object-position:center 65%}
+
+/* ===== v5 : l'humain, pictos, photos intégrées ===== */
+.ico{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;color:var(--vigne)}
+.liste-guichet.tuiles a{justify-content:flex-start;align-items:center;gap:14px}
+.liste-guichet.tuiles a .lib{flex:1;color:var(--truffe);font-size:1.02rem;white-space:normal}
+.liste-guichet.tuiles a .ico{background:#fff;border-radius:50%;padding:7px;width:40px;height:40px;box-shadow:inset 0 0 0 1px var(--ligne)}
+.liste-guichet.tuiles li:nth-child(4n+1) .ico{color:var(--or-fonce)}
+.liste-guichet.tuiles li:hover .ico{background:var(--vigne);color:#fff;box-shadow:none}
+
+/* La vie au village : collage */
+.vie{padding:72px 0;background:linear-gradient(180deg,#fff,var(--pierre-2))}
+.vie-tete{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.vie-tete p{margin:0;color:var(--doux);font-family:var(--titre);font-size:1.25rem}
+.vie-grille{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;grid-template-rows:230px 230px;gap:14px}
+.vie-grille figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:var(--pierre)}
+.vie-grille img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.vie-grille figure:hover img{transform:scale(1.04)}
+.vie-grille figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 11px;color:#fff;font-size:.92rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(20,14,10,.8))}
+.vie-grille figcaption .credit{font-size:.7rem}.vie-grille figcaption a{color:#eadfcd}
+.vie-grille .v1{grid-row:span 2}
+.vie-grille .v4{grid-row:span 2}
+@media (max-width:900px){.vie-grille{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,190px)}.vie-grille .v4{grid-row:span 1}}
+.emblemes{display:flex;align-items:center;gap:22px;margin-top:30px;padding:18px 22px;background:#fff;border:1px solid var(--ligne);border-radius:10px}
+.emblemes img{height:60px;width:auto}
+.emblemes p{margin:0;color:var(--doux);font-size:.95rem;max-width:60ch}
+@media (max-width:640px){.emblemes{flex-wrap:wrap}}
+
+/* Photos intégrées : cadre décalé, coins doux */
+.cote>figure.illu,.cote>div>figure.illu{position:relative;margin:8px 10px 10px 0}
+.cote figure.illu img{border-radius:10px;position:relative;z-index:1}
+.cote figure.illu::before{content:"";position:absolute;inset:14px -10px -10px 14px;border-radius:10px;background:var(--vigne-clair);z-index:0}
+.contenu .cote:nth-of-type(even) figure.illu::before{background:#f3e4b8}
+.cote figure.illu figcaption{position:relative;z-index:1;margin-top:16px}
+.mosaique li,.monuments article,.fiche.photo{border-radius:10px}
+.fiche.photo img{transition:transform .5s ease}.fiche.photo:hover img{transform:scale(1.03)}
+.fiche.photo{position:relative}
+.titre-page.photo{padding:180px 0 48px}
+.titre-page.photo::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:26px;background:#fff;clip-path:ellipse(75% 100% at 50% 100%)}
+.titre-page.photo .enveloppe{position:relative;z-index:1;padding-bottom:10px}
+.credit-tete{bottom:30px;z-index:2}
+@media (max-width:560px){.liste-guichet.tuiles{grid-template-columns:1fr 1fr;gap:8px}.liste-guichet.tuiles a{flex-direction:column;align-items:flex-start;gap:8px;padding:14px}.liste-guichet.tuiles a::after{display:none}.liste-guichet.tuiles a .lib{font-size:.95rem}}
+.fiches:has(>:nth-child(4):last-child){grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
