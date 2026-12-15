@@ -372,7 +372,23 @@ h1,h2,h3,p{margin:0}
 .d3__v img{border-radius:20px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .d3__v img+img{position:absolute;right:-18px;bottom:0;width:58%;border:5px solid var(--vert)}
 .d3__v img{height:auto;object-fit:contain}
-@media(max-width:700px){.hero__ph img{object-position:14% 50%;filter:brightness(.6)}}
+.flot{padding:0 20px 0 7px;gap:10px}
+.flot .flot__ic{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#25d366;color:#fff}
+.flot .flot__ic .ic{width:21px;height:21px}
+.eil-c--2 .eil-ph{position:absolute;left:0;right:0;bottom:0;height:150px;border-radius:20px;overflow:hidden}
+.eil-c--4{background:#1d2e1e}
+.eil-c--4>img{filter:none;opacity:.5;transform:none}
+.eil-c--4::before{background:linear-gradient(100deg,rgba(29,46,30,.6) 0%,rgba(29,46,30,0) 60%)}
+@media(max-width:700px){.pied__bas{padding-bottom:96px}}
+@media(max-width:1060px){.eil-c--2 .eil-ph{position:relative;height:190px;margin:22px -24px 0;border-radius:0 0 20px 20px}}
+@media(max-width:700px){
+ .hero__ph img{object-position:50% 40%;filter:brightness(.72)}
+ .verre{display:none}
+ .nav__cta{display:none}
+ .nav .nav__tel{display:flex;margin-left:auto;margin-right:8px}
+ .nav .nav__tel span{display:none}
+ .nav .nav__tel i{width:46px;height:46px}
+}
 @media(max-width:700px){.d3__v{padding-bottom:0;display:grid;gap:12px}.d3__v img+img{position:static;width:100%;border:0}.band ul{display:grid;grid-template-columns:1fr 1fr;justify-items:start;gap:18px 12px;padding:0 20px}}
 @media(max-width:1060px){.aa{padding:76px 0}.aa .wrap,.d3__g{grid-template-columns:1fr;gap:34px}.d3__g{padding:40px 24px}.d3__v img+img{right:0}.d3{padding:0 0 76px}}
 </style>
@@ -416,7 +432,7 @@ h1,h2,h3,p{margin:0}
 <a class="skip" href="#contenu">Aller au contenu</a>
 
 <header class="hero" id="accueil">
- <div class="hero__ph"><img src="img/hero.jpg" alt="Jardin avec palmier, pelouse et pas japonais en dalles claires, réalisé par Aux Jardins d'Elina" width="1600" height="721" fetchpriority="high"></div>
+ <div class="hero__ph"><picture><source media="(max-width:700px)" srcset="img/hero-mobile.jpg" width="721" height="1600"><img src="img/hero.jpg" alt="Jardin avec palmier, pelouse et pas japonais en dalles claires, réalisé par Aux Jardins d'Elina" width="1600" height="721" fetchpriority="high"></picture></div>
  <nav class="nav" id="nav" aria-label="Navigation principale">
   <a class="logo" href="#accueil" aria-label="Aux Jardins d'Elina, accueil"><b><svg class="ic"><use href="#i-feuille"/></svg></b><span>Aux Jardins<small>d'Elina</small></span></a>
   <ul id="menu">
@@ -591,9 +607,9 @@ h1,h2,h3,p{margin:0}
     </div>
     <div class="sa__ph rv" style="--i:1" aria-hidden="true">
      <img class="on" data-s="p-pr" src="img/pose-gazon.jpg" alt="" loading="lazy">
-     <img data-s="p-et" src="img/debroussaillage.jpg" alt="" loading="lazy">
-     <img data-s="p-au" src="img/topiaires.jpg" alt="" loading="lazy">
-     <img data-s="p-hi" src="img/cypres.jpg" alt="" loading="lazy">
+     <img data-s="p-et" src="img/ete.jpg" alt="" loading="lazy">
+     <img data-s="p-au" src="img/automne.jpg" alt="" loading="lazy">
+     <img data-s="p-hi" src="img/hiver.jpg" alt="" loading="lazy">
      <p>En contrat annuel, le rythme des passages est fixé avec vous selon le terrain.</p>
     </div>
    </div>
@@ -666,9 +682,9 @@ h1,h2,h3,p{margin:0}
   <div><h3>Le site</h3><ul><li><a href="#apropos">À propos</a></li><li><a href="#avant-apres">Avant, après</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#faq">Questions</a></li></ul></div>
   <div><h3>Contact</h3><ul><li><a href="tel:+33620376510">06 20 37 65 10</a></li><li><a href="mailto:g.dondero@auxjardinsdelina.fr">g.dondero@auxjardinsdelina.fr</a></li><li><span>1518 chemin des Daulands<br>84700 Sorgues</span></li></ul></div>
  </div>
- <div class="pied__bas"><span>© Aux Jardins d'Elina, Sorgues. Site de démonstration, photos Aux Jardins d'Elina.</span><span>Mentions légales à compléter</span></div>
+ <div class="pied__bas"><span>© Aux Jardins d'Elina, Sorgues. Site de démonstration, photos Aux Jardins d'Elina, sauf automne (Yoksel Zok) et hiver (Georg Eiermann) sur Unsplash.</span><span>Mentions légales à compléter</span></div>
 </footer>
-<a class="flot" href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20je%20souhaite%20un%20devis%20pour%20mon%20jardin." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#l-wa"/></svg>Devis WhatsApp</a>
+<a class="flot" href="https://wa.me/33620376510?text=Bonjour%20Guillaume%2C%20je%20souhaite%20un%20devis%20pour%20mon%20jardin." target="_blank" rel="noopener"><i class="flot__ic"><svg class="ic" aria-hidden="true"><use href="#i-wa-m"/></svg></i>Devis WhatsApp</a>
 
 <script>
 document.documentElement.classList.add("js");
